@@ -1,0 +1,162 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO eight_bit_counter
+  CLASS BLOCK ;
+  FOREIGN eight_bit_counter ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 200.000 BY 100.000 ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal4 ;
+        RECT 15.260 14.900 16.260 83.380 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 65.260 14.900 66.260 83.380 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 115.260 14.900 116.260 83.380 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 165.260 14.900 166.260 83.380 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal4 ;
+        RECT 18.260 14.900 19.260 83.380 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 68.260 14.900 69.260 83.380 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 118.260 14.900 119.260 83.380 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 168.260 14.900 169.260 83.380 ;
+    END
+  END VSS
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 1.450800 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 49.780 0.400 50.180 ;
+    END
+  END clk
+  PIN led[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 11.800 99.600 12.200 100.000 ;
+    END
+  END led[0]
+  PIN led[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 36.760 99.600 37.160 100.000 ;
+    END
+  END led[1]
+  PIN led[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 61.720 99.600 62.120 100.000 ;
+    END
+  END led[2]
+  PIN led[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 86.680 99.600 87.080 100.000 ;
+    END
+  END led[3]
+  PIN led[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 111.640 99.600 112.040 100.000 ;
+    END
+  END led[4]
+  PIN led[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 136.600 99.600 137.000 100.000 ;
+    END
+  END led[5]
+  PIN led[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 161.560 99.600 161.960 100.000 ;
+    END
+  END led[6]
+  PIN led[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 186.520 99.600 186.920 100.000 ;
+    END
+  END led[7]
+  PIN rst_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.180700 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 199.600 49.780 200.000 50.180 ;
+    END
+  END rst_n
+  OBS
+      LAYER GatPoly ;
+        RECT 5.760 14.970 193.920 83.310 ;
+      LAYER Metal1 ;
+        RECT 5.760 14.900 193.920 83.380 ;
+      LAYER Metal2 ;
+        RECT 12.410 99.390 36.550 99.640 ;
+        RECT 37.370 99.390 61.510 99.640 ;
+        RECT 62.330 99.390 86.470 99.640 ;
+        RECT 87.290 99.390 111.430 99.640 ;
+        RECT 112.250 99.390 136.390 99.640 ;
+        RECT 137.210 99.390 161.350 99.640 ;
+        RECT 162.170 99.390 186.310 99.640 ;
+        RECT 187.130 99.390 193.545 99.640 ;
+        RECT 11.900 14.975 193.545 99.390 ;
+      LAYER Metal3 ;
+        RECT 0.400 50.390 199.600 83.260 ;
+        RECT 0.610 49.570 199.390 50.390 ;
+        RECT 0.400 15.020 199.600 49.570 ;
+  END
+END eight_bit_counter
+END LIBRARY
+

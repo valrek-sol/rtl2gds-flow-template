@@ -1,0 +1,81 @@
+meta:
+  version: 3
+  flow: Classic
+
+DESIGN_NAME: eight_bit_counter
+
+# Synthesizable RTL only. Do not include the testbench.
+VERILOG_FILES:
+  - dir::../../src/rtl/eight_bit_counter.sv
+
+# Initial macro floorplan
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 200, 100]
+PL_TARGET_DENSITY_PCT: 40
+
+# Pin placement and routing
+FP_PIN_ORDER_CFG: dir::pin_order.cfg
+FP_PDN_MULTILAYER: false
+RT_MAX_LAYER: Metal4
+
+# Timing constraints
+PNR_SDC_FILE: dir::impl.sdc
+SIGNOFF_SDC_FILE: dir::signoff.sdc
+
+# Power distribution
+VDD_NETS: ["VDD"]
+GND_NETS: ["VSS"]
+VERILOG_POWER_DEFINE: "USE_POWER_PINS"
+
+# Clock
+CLOCK_PORT: clk
+CLOCK_NET: clk
+CLOCK_PERIOD: 20
+
+# IHP standard-cell library
+STD_CELL_LIBRARY: sg13cmos5l_stdcell
+
+# Timing libraries
+LIB:
+  "*_fast_1p32V_m40C":
+    - pdk_dir::libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_fast_1p32V_m40C.lib.gz
+
+  "*_fast_1p65V_m40C":
+    - pdk_dir::libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_fast_1p65V_m40C.lib.gz
+
+  "*_slow_1p08V_125C":
+    - pdk_dir::libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_slow_1p08V_125C.lib.gz
+
+  "*_slow_1p35V_125C":
+    - pdk_dir::libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_slow_1p35V_125C.lib.gz
+
+  "*_typ_1p20V_25C":
+    - pdk_dir::libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p20V_25C.lib.gz
+
+  "*_typ_1p50V_25C":
+    - pdk_dir::libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz
+
+# Multi-corner timing analysis
+STA_CORNERS:
+  - nom_fast_1p32V_m40C
+  - nom_fast_1p65V_m40C
+  - nom_slow_1p08V_125C
+  - nom_slow_1p35V_125C
+  - nom_typ_1p20V_25C
+  - nom_typ_1p50V_25C
+
+DEFAULT_CORNER: nom_typ_1p50V_25C
+
+# Physical verification
+RUN_CTS: true
+RUN_DRT: true
+RUN_SPEF_EXTRACTION: true
+RUN_MCSTA: true
+RUN_IRDROP_REPORT: true
+
+RUN_MAGIC_STREAMOUT: true
+RUN_KLAYOUT_STREAMOUT: true
+RUN_KLAYOUT_XOR: true
+RUN_MAGIC_DRC: true
+RUN_KLAYOUT_DRC: true
+RUN_LVS: true

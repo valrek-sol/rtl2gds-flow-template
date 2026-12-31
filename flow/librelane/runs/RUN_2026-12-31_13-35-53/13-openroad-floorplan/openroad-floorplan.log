@@ -1,0 +1,104 @@
++ define_corners nom_typ_1p50V_25C
+Reading timing models for corner nom_typ_1p50V_25C…
+Reading timing library for the 'nom_typ_1p50V_25C' corner at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz'…
++ read_liberty -corner nom_typ_1p50V_25C /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz
+Reading timing library for the 'nom_typ_1p50V_25C' corner at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz'…
++ read_liberty -corner nom_typ_1p50V_25C /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz
+Reading technology LEF file at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_tech.lef'…
++ read_lef /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_tech.lef
+[INFO ODB-0227] LEF file: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_tech.lef, created 15 layers, 52 vias
+Reading cell LEF file at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_stdcell.lef'…
++ read_lef /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_stdcell.lef
+[INFO ODB-0227] LEF file: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_stdcell.lef, created 84 library cells
+Reading gpio pad LEF file at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/sg13cmos5l_io.lef'…
++ read_lef /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/sg13cmos5l_io.lef
+[INFO ODB-0227] LEF file: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/sg13cmos5l_io.lef, created 34 library cells
+Reading top-level netlist at '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/06-yosys-synthesis/eight_bit_counter.nl.v'…
++ read_verilog /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/06-yosys-synthesis/eight_bit_counter.nl.v
+Linking design 'eight_bit_counter' from netlist…
++ link_design eight_bit_counter
+Reading design constraints file at '/foss/designs/rtl2gds-flow-template/flow/librelane/impl.sdc'…
++ read_sdc /foss/designs/rtl2gds-flow-template/flow/librelane/impl.sdc
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4.0
+[INFO] Setting input delay to: 4.0
+[INFO] Setting load to: 0.006
+[INFO] Setting clock uncertainty to: 0.25 for setup, 0.1 for hold
+[INFO] Setting clock transition to: 0.15
+[INFO] Setting timing derate to: 5.0%
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ set_propagated_clock _a00045ffaaaa0000_p_Clock
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Thu Dec 31 13:35:54 2026
+###############################################################################
+current_design eight_bit_counter
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name clk -period 20.0000 [get_ports {clk}]
+set_clock_transition 0.1500 [get_clocks {clk}]
+set_clock_uncertainty -setup 0.2500 clk
+set_clock_uncertainty -hold 0.1000 clk
+set_propagated_clock [get_clocks {clk}]
+set_input_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {rst_n}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[0]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[1]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[2]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[3]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[4]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[5]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[6]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[7]}]
+###############################################################################
+# Environment
+###############################################################################
+set_load -pin_load 0.0060 [get_ports {led[7]}]
+set_load -pin_load 0.0060 [get_ports {led[6]}]
+set_load -pin_load 0.0060 [get_ports {led[5]}]
+set_load -pin_load 0.0060 [get_ports {led[4]}]
+set_load -pin_load 0.0060 [get_ports {led[3]}]
+set_load -pin_load 0.0060 [get_ports {led[2]}]
+set_load -pin_load 0.0060 [get_ports {led[1]}]
+set_load -pin_load 0.0060 [get_ports {led[0]}]
+set_driving_cell -lib_cell sg13cmos5l_buf_4 -pin {X} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {clk}]
+set_driving_cell -lib_cell sg13cmos5l_buf_4 -pin {X} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {rst_n}]
+set_timing_derate -early 0.9500
+set_timing_derate -late 1.0500
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_fanout 10.0000 [current_design]
+%OL_END_REPORT
+Using site height: 3.78 and site width: 0.48…
+[INFO] Using absolute sizing for the floorplan.
++ initialize_floorplan -site CoreSite -die_area 0.0 0.0 200.0 100.0 -core_area 5.76 15.12 194.24 84.88
+[INFO IFP-0001] Added 18 rows of 392 site CoreSite.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 200.000 100.000 ) um
+[INFO IFP-0101] Core BBox: (  5.760 15.120 ) ( 193.920 83.160 ) um
+[INFO IFP-0102] Core area:                        12802.406 um^2
+[INFO IFP-0103] Total instances area:               558.835 um^2
+[INFO IFP-0104] Effective utilization:                0.044
+[INFO IFP-0105] Number of instances:                     22
+[INFO IFP-0030] Inserted 0 tiecells using sg13cmos5l_tielo/L_LO.
+[INFO IFP-0030] Inserted 0 tiecells using sg13cmos5l_tiehi/L_HI.
+[INFO] Extracting DIE_AREA and CORE_AREA from the floorplan
+[INFO] Floorplanned on a die area of 0.0 0.0 200.0 100.0 (µm).
+[INFO] Floorplanned on a core area of 5.76 15.12 193.92 83.16 (µm).
+Writing metric design__die__bbox: 0.0 0.0 200.0 100.0
+Writing metric design__core__bbox: 5.76 15.12 193.92 83.16
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Inverter                                  1       5.44
+  Sequential cell                           8     391.91
+  Multi-Input combinational cell           13     161.48
+  Total                                    22     558.84
+Writing OpenROAD database to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/13-openroad-floorplan/eight_bit_counter.odb'…
+Writing netlist to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/13-openroad-floorplan/eight_bit_counter.nl.v'…
+Writing powered netlist to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/13-openroad-floorplan/eight_bit_counter.pnl.v'…
+Writing layout to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/13-openroad-floorplan/eight_bit_counter.def'…
+Writing timing constraints to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/13-openroad-floorplan/eight_bit_counter.sdc'…

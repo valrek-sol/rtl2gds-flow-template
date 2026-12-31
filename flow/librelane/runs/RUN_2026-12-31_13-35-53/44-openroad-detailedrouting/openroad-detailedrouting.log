@@ -1,0 +1,319 @@
++ define_corners nom_typ_1p50V_25C
+Reading timing models for corner nom_typ_1p50V_25C…
+Reading timing library for the 'nom_typ_1p50V_25C' corner at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz'…
++ read_liberty -corner nom_typ_1p50V_25C /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz
+Reading timing library for the 'nom_typ_1p50V_25C' corner at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz'…
++ read_liberty -corner nom_typ_1p50V_25C /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz
+Reading OpenROAD database at '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/42-openroad-repairantennas/1-openroad-diodeinsertion/eight_bit_counter.odb'…
++ read_db /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/42-openroad-repairantennas/1-openroad-diodeinsertion/eight_bit_counter.odb
++ read_current_sdc 
+Reading design constraints file at '/foss/designs/rtl2gds-flow-template/flow/librelane/impl.sdc'…
++ read_sdc /foss/designs/rtl2gds-flow-template/flow/librelane/impl.sdc
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4.0
+[INFO] Setting input delay to: 4.0
+[INFO] Setting load to: 0.006
+[INFO] Setting clock uncertainty to: 0.25 for setup, 0.1 for hold
+[INFO] Setting clock transition to: 0.15
+[INFO] Setting timing derate to: 5.0%
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ set_propagated_clock _301a2df0aaaa0000_p_Clock
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Thu Dec 31 13:36:02 2026
+###############################################################################
+current_design eight_bit_counter
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name clk -period 20.0000 [get_ports {clk}]
+set_clock_transition 0.1500 [get_clocks {clk}]
+set_clock_uncertainty -setup 0.2500 clk
+set_clock_uncertainty -hold 0.1000 clk
+set_propagated_clock [get_clocks {clk}]
+set_input_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {rst_n}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[0]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[1]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[2]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[3]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[4]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[5]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[6]}]
+set_output_delay 4.0000 -clock [get_clocks {clk}] -add_delay [get_ports {led[7]}]
+###############################################################################
+# Environment
+###############################################################################
+set_load -pin_load 0.0060 [get_ports {led[7]}]
+set_load -pin_load 0.0060 [get_ports {led[6]}]
+set_load -pin_load 0.0060 [get_ports {led[5]}]
+set_load -pin_load 0.0060 [get_ports {led[4]}]
+set_load -pin_load 0.0060 [get_ports {led[3]}]
+set_load -pin_load 0.0060 [get_ports {led[2]}]
+set_load -pin_load 0.0060 [get_ports {led[1]}]
+set_load -pin_load 0.0060 [get_ports {led[0]}]
+set_driving_cell -lib_cell sg13cmos5l_buf_4 -pin {X} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {clk}]
+set_driving_cell -lib_cell sg13cmos5l_buf_4 -pin {X} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {rst_n}]
+set_timing_derate -early 0.9500
+set_timing_derate -late 1.0500
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_fanout 10.0000 [current_design]
+%OL_END_REPORT
++ set_routing_layers -signal Metal2-Metal4 -clock Metal2-Metal4
++ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/44-openroad-detailedrouting/drt-run-0/eight_bit_counter.drc
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer Cont
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer Via1
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer Via1
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer Via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer Via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer TopVia1
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer TopVia1
+
+Units:                1000
+Number of layers:     11
+Number of macros:     118
+Number of vias:       55
+Number of viarulegen: 4
+
+[INFO DRT-0150] Reading design.
+
+Design:                   eight_bit_counter
+Die area:                 ( 0 0 ) ( 200000 100000 )
+Number of track patterns: 10
+Number of DEF vias:       0
+Number of components:     47
+Number of terminals:      12
+Number of snets:          2
+Number of nets:           49
+
+[INFO DRT-0167] List of default vias:
+  Layer Via2
+    default via: Via2_YX
+  Layer Via3
+    default via: Via3_XY
+  Layer TopVia1
+    default via: TopVia1EWNS
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 20.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete GatPoly.
+[INFO DRT-0024]   Complete Cont.
+[INFO DRT-0024]   Complete Metal1.
+[INFO DRT-0024]   Complete Via1.
+[INFO DRT-0024]   Complete Metal2.
+[INFO DRT-0024]   Complete Via2.
+[INFO DRT-0024]   Complete Metal3.
+[INFO DRT-0024]   Complete Via3.
+[INFO DRT-0024]   Complete Metal4.
+[INFO DRT-0024]   Complete TopVia1.
+[INFO DRT-0024]   Complete TopMetal1.
+[INFO DRT-0033] GatPoly shape region query size = 0.
+[INFO DRT-0033] Cont shape region query size = 0.
+[INFO DRT-0033] Metal1 shape region query size = 1646.
+[INFO DRT-0033] Via1 shape region query size = 152.
+[INFO DRT-0033] Metal2 shape region query size = 160.
+[INFO DRT-0033] Via2 shape region query size = 152.
+[INFO DRT-0033] Metal3 shape region query size = 230.
+[INFO DRT-0033] Via3 shape region query size = 152.
+[INFO DRT-0033] Metal4 shape region query size = 92.
+[INFO DRT-0033] TopVia1 shape region query size = 0.
+[INFO DRT-0033] TopMetal1 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 99 pins.
+[INFO DRT-0081]   Complete 20 unique inst patterns.
+[INFO DRT-0084]   Complete 30 groups.
+#scanned instances     = 47
+#unique  instances     = 20
+#stdCellGenAp          = 759
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 589
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 129
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:00, memory = 107.53 (MB), peak = 105.70 (MB)
+
+[INFO DRT-0157] Number of guides:     315
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 27 STEP 7200 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 13 STEP 7200 ;
+[INFO DRT-0028]   Complete GatPoly.
+[INFO DRT-0028]   Complete Cont.
+[INFO DRT-0028]   Complete Metal1.
+[INFO DRT-0028]   Complete Via1.
+[INFO DRT-0028]   Complete Metal2.
+[INFO DRT-0028]   Complete Via2.
+[INFO DRT-0028]   Complete Metal3.
+[INFO DRT-0028]   Complete Via3.
+[INFO DRT-0028]   Complete Metal4.
+[INFO DRT-0028]   Complete TopVia1.
+[INFO DRT-0028]   Complete TopMetal1.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete GatPoly (guide).
+[INFO DRT-0035]   Complete Cont (guide).
+[INFO DRT-0035]   Complete Metal1 (guide).
+[INFO DRT-0035]   Complete Via1 (guide).
+[INFO DRT-0035]   Complete Metal2 (guide).
+[INFO DRT-0035]   Complete Via2 (guide).
+[INFO DRT-0035]   Complete Metal3 (guide).
+[INFO DRT-0035]   Complete Via3 (guide).
+[INFO DRT-0035]   Complete Metal4 (guide).
+[INFO DRT-0035]   Complete TopVia1 (guide).
+[INFO DRT-0035]   Complete TopMetal1 (guide).
+[INFO DRT-0036] GatPoly guide region query size = 0.
+[INFO DRT-0036] Cont guide region query size = 0.
+[INFO DRT-0036] Metal1 guide region query size = 117.
+[INFO DRT-0036] Via1 guide region query size = 0.
+[INFO DRT-0036] Metal2 guide region query size = 103.
+[INFO DRT-0036] Via2 guide region query size = 0.
+[INFO DRT-0036] Metal3 guide region query size = 49.
+[INFO DRT-0036] Via3 guide region query size = 0.
+[INFO DRT-0036] Metal4 guide region query size = 0.
+[INFO DRT-0036] TopVia1 guide region query size = 0.
+[INFO DRT-0036] TopMetal1 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 107.55 (MB), peak = 105.70 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 103 vertical wires in 1 frboxes and 166 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 11 vertical wires in 1 frboxes and 15 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 109.11 (MB), peak = 107.39 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 109.20 (MB), peak = 107.55 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:00, memory = 111.60 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:00, memory = 111.60 (MB).
+    Completing 30% with 0 violations.
+    elapsed time = 00:00:00, memory = 114.64 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 113.38 (MB).
+    Completing 60% with 2 violations.
+    elapsed time = 00:00:00, memory = 115.28 (MB).
+    Completing 70% with 2 violations.
+    elapsed time = 00:00:00, memory = 115.28 (MB).
+    Completing 80% with 2 violations.
+    elapsed time = 00:00:00, memory = 119.23 (MB).
+    Completing 100% with 3 violations.
+    elapsed time = 00:00:00, memory = 120.48 (MB).
+[INFO DRT-0199]   Number of violations = 3.
+Viol/Layer      Metal2
+Metal Spacing        2
+Short                1
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 392.69 (MB), peak = 432.89 (MB)
+Total wire length = 1191 um.
+Total wire length on LAYER Metal1 = 0 um.
+Total wire length on LAYER Metal2 = 481 um.
+Total wire length on LAYER Metal3 = 709 um.
+Total wire length on LAYER Metal4 = 0 um.
+Total wire length on LAYER TopMetal1 = 0 um.
+Total number of vias = 235.
+Up-via summary (total 235):
+
+---------------
+ GatPoly      0
+  Metal1    132
+  Metal2    103
+  Metal3      0
+  Metal4      0
+---------------
+        235
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 3 violations.
+    elapsed time = 00:00:00, memory = 392.69 (MB).
+    Completing 20% with 3 violations.
+    elapsed time = 00:00:00, memory = 392.70 (MB).
+    Completing 30% with 3 violations.
+    elapsed time = 00:00:00, memory = 393.28 (MB).
+    Completing 40% with 3 violations.
+    elapsed time = 00:00:00, memory = 393.38 (MB).
+    Completing 50% with 3 violations.
+    elapsed time = 00:00:00, memory = 397.98 (MB).
+    Completing 60% with 3 violations.
+    elapsed time = 00:00:00, memory = 399.86 (MB).
+    Completing 70% with 1 violations.
+    elapsed time = 00:00:00, memory = 399.86 (MB).
+    Completing 80% with 1 violations.
+    elapsed time = 00:00:00, memory = 400.48 (MB).
+    Completing 90% with 1 violations.
+    elapsed time = 00:00:00, memory = 404.70 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 405.82 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 448.82 (MB), peak = 446.85 (MB)
+Total wire length = 1195 um.
+Total wire length on LAYER Metal1 = 0 um.
+Total wire length on LAYER Metal2 = 474 um.
+Total wire length on LAYER Metal3 = 720 um.
+Total wire length on LAYER Metal4 = 0 um.
+Total wire length on LAYER TopMetal1 = 0 um.
+Total number of vias = 229.
+Up-via summary (total 229):
+
+---------------
+ GatPoly      0
+  Metal1    129
+  Metal2    100
+  Metal3      0
+  Metal4      0
+---------------
+        229
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 1195 um.
+Total wire length on LAYER Metal1 = 0 um.
+Total wire length on LAYER Metal2 = 474 um.
+Total wire length on LAYER Metal3 = 720 um.
+Total wire length on LAYER Metal4 = 0 um.
+Total wire length on LAYER TopMetal1 = 0 um.
+Total number of vias = 229.
+Up-via summary (total 229):
+
+---------------
+ GatPoly      0
+  Metal1    129
+  Metal2    100
+  Metal3      0
+  Metal4      0
+---------------
+        229
+
+
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 448.91 (MB), peak = 447.02 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 0.77s
++ check_antennas 
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Clock buffer                              3     136.08
+  Timing Repair Buffer                     22     277.60
+  Inverter                                  1       5.44
+  Sequential cell                           8     391.91
+  Multi-Input combinational cell           13     161.48
+  Total                                    47     972.52
+Writing OpenROAD database to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/44-openroad-detailedrouting/eight_bit_counter.odb'…
+Writing netlist to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/44-openroad-detailedrouting/eight_bit_counter.nl.v'…
+Writing powered netlist to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/44-openroad-detailedrouting/eight_bit_counter.pnl.v'…
+Writing layout to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/44-openroad-detailedrouting/eight_bit_counter.def'…
+Writing timing constraints to '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/44-openroad-detailedrouting/eight_bit_counter.sdc'…

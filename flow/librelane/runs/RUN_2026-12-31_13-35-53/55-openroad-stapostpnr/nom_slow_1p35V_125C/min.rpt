@@ -1,0 +1,1062 @@
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= nom_slow_1p35V_125C Corner ===================================
+
+Startpoint: _32_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _32_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019599    0.000514    0.155098 ^ _32_/CLK (sg13cmos5l_dfrbpq_1)
+     5    0.016624    0.080975    0.194859    0.349957 ^ _32_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net6 (net)
+                      0.080978    0.000548    0.350505 ^ hold22/A (sg13cmos5l_dlygate4sd3_1)
+     1    0.005836    0.050799    0.411129    0.761634 ^ hold22/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net22 (net)
+                      0.050799    0.000415    0.762049 ^ _25_/A (sg13cmos5l_xor2_1)
+     1    0.002165    0.027309    0.057203    0.819252 v _25_/X (sg13cmos5l_xor2_1)
+                                                         _10_ (net)
+                      0.027309    0.000076    0.819328 v _32_/D (sg13cmos5l_dfrbpq_1)
+                                              0.819328   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020247    0.000657    0.179097 ^ _32_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279097   clock uncertainty
+                                 -0.023999    0.255098   clock reconvergence pessimism
+                                 -0.038934    0.216164   library hold time
+                                              0.216164   data required time
+---------------------------------------------------------------------------------------------
+                                              0.216164   data required time
+                                             -0.819328   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.603164   slack (MET)
+
+
+Startpoint: _30_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _31_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019510    0.000775    0.155303 ^ _30_/CLK (sg13cmos5l_dfrbpq_1)
+     3    0.009289    0.041740    0.169377    0.324680 v _30_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net4 (net)
+                      0.041750    0.000615    0.325295 v _22_/C (sg13cmos5l_nand3_1)
+     1    0.005024    0.043624    0.050143    0.375438 ^ _22_/Y (sg13cmos5l_nand3_1)
+                                                         _01_ (net)
+                      0.043625    0.000369    0.375807 ^ _23_/B (sg13cmos5l_xnor2_1)
+     1    0.001867    0.029116    0.049933    0.425741 v _23_/Y (sg13cmos5l_xnor2_1)
+                                                         _09_ (net)
+                      0.029116    0.000067    0.425807 v hold11/A (sg13cmos5l_dlygate4sd3_1)
+     1    0.001732    0.036759    0.391654    0.817461 v hold11/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net11 (net)
+                      0.036759    0.000062    0.817524 v _31_/D (sg13cmos5l_dfrbpq_1)
+                                              0.817524   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020161    0.000924    0.179303 ^ _31_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279303   clock uncertainty
+                                 -0.023851    0.255451   clock reconvergence pessimism
+                                 -0.041707    0.213744   library hold time
+                                              0.213744   data required time
+---------------------------------------------------------------------------------------------
+                                              0.213744   data required time
+                                             -0.817524   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.603779   slack (MET)
+
+
+Startpoint: _28_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _28_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019513    0.000903    0.155431 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+     4    0.015666    0.076865    0.191831    0.347261 ^ _28_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net2 (net)
+                      0.076874    0.000803    0.348064 ^ hold20/A (sg13cmos5l_dlygate4sd3_1)
+     3    0.015927    0.092573    0.445902    0.793966 ^ hold20/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net20 (net)
+                      0.092579    0.000776    0.794742 ^ _14_/A (sg13cmos5l_inv_1)
+     1    0.001711    0.027513    0.035445    0.830187 v _14_/Y (sg13cmos5l_inv_1)
+                                                         _06_ (net)
+                      0.027513    0.000062    0.830249 v _28_/D (sg13cmos5l_dfrbpq_1)
+                                              0.830249   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020166    0.001150    0.179529 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279529   clock uncertainty
+                                 -0.024098    0.255431   clock reconvergence pessimism
+                                 -0.039008    0.216423   library hold time
+                                              0.216423   data required time
+---------------------------------------------------------------------------------------------
+                                              0.216423   data required time
+                                             -0.830249   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.613826   slack (MET)
+
+
+Startpoint: _34_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _35_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019602    0.000730    0.155314 ^ _34_/CLK (sg13cmos5l_dfrbpq_1)
+     3    0.010212    0.044906    0.171909    0.327224 v _34_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net8 (net)
+                      0.044915    0.000583    0.327807 v _18_/C (sg13cmos5l_nand4_1)
+     1    0.004772    0.045199    0.052745    0.380552 ^ _18_/Y (sg13cmos5l_nand4_1)
+                                                         _05_ (net)
+                      0.045200    0.000354    0.380905 ^ _19_/B (sg13cmos5l_xnor2_1)
+     1    0.002323    0.031683    0.052339    0.433244 v _19_/Y (sg13cmos5l_xnor2_1)
+                                                         _13_ (net)
+                      0.031683    0.000143    0.433387 v hold13/A (sg13cmos5l_dlygate4sd3_1)
+     1    0.002556    0.039354    0.395849    0.829237 v hold13/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net13 (net)
+                      0.039355    0.000091    0.829328 v _35_/D (sg13cmos5l_dfrbpq_1)
+                                              0.829328   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020252    0.000957    0.179397 ^ _35_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279397   clock uncertainty
+                                 -0.023856    0.255541   clock reconvergence pessimism
+                                 -0.042449    0.213092   library hold time
+                                              0.213092   data required time
+---------------------------------------------------------------------------------------------
+                                              0.213092   data required time
+                                             -0.829328   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.616236   slack (MET)
+
+
+Startpoint: _28_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _30_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019513    0.000903    0.155431 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+     4    0.015504    0.062869    0.185576    0.341007 v _28_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net2 (net)
+                      0.062880    0.000779    0.341785 v _20_/A (sg13cmos5l_nand2_1)
+     1    0.005652    0.042089    0.046728    0.388513 ^ _20_/Y (sg13cmos5l_nand2_1)
+                                                         _00_ (net)
+                      0.042097    0.000222    0.388735 ^ _21_/B (sg13cmos5l_xnor2_1)
+     1    0.002237    0.030948    0.051183    0.439917 v _21_/Y (sg13cmos5l_xnor2_1)
+                                                         _08_ (net)
+                      0.030948    0.000082    0.439999 v hold19/A (sg13cmos5l_dlygate4sd3_1)
+     1    0.001834    0.037087    0.392868    0.832867 v hold19/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net19 (net)
+                      0.037087    0.000065    0.832932 v _30_/D (sg13cmos5l_dfrbpq_1)
+                                              0.832932   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020162    0.000987    0.179367 ^ _30_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279367   clock uncertainty
+                                 -0.023851    0.255515   clock reconvergence pessimism
+                                 -0.041803    0.213712   library hold time
+                                              0.213712   data required time
+---------------------------------------------------------------------------------------------
+                                              0.213712   data required time
+                                             -0.832932   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.619220   slack (MET)
+
+
+Startpoint: _32_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _33_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019599    0.000514    0.155098 ^ _32_/CLK (sg13cmos5l_dfrbpq_1)
+     5    0.016316    0.065522    0.187995    0.343093 v _32_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net6 (net)
+                      0.065523    0.000370    0.343463 v _26_/A (sg13cmos5l_nand2_1)
+     1    0.005076    0.040466    0.045498    0.388962 ^ _26_/Y (sg13cmos5l_nand2_1)
+                                                         _03_ (net)
+                      0.040466    0.000197    0.389159 ^ _27_/B (sg13cmos5l_xnor2_1)
+     1    0.002368    0.031495    0.051347    0.440506 v _27_/Y (sg13cmos5l_xnor2_1)
+                                                         _11_ (net)
+                      0.031496    0.000085    0.440590 v hold17/A (sg13cmos5l_dlygate4sd3_1)
+     1    0.001903    0.037312    0.393374    0.833964 v hold17/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net17 (net)
+                      0.037312    0.000070    0.834033 v _33_/D (sg13cmos5l_dfrbpq_1)
+                                              0.834033   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020250    0.000863    0.179303 ^ _33_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279303   clock uncertainty
+                                 -0.023856    0.255447   clock reconvergence pessimism
+                                 -0.041853    0.213594   library hold time
+                                              0.213594   data required time
+---------------------------------------------------------------------------------------------
+                                              0.213594   data required time
+                                             -0.834033   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.620439   slack (MET)
+
+
+Startpoint: _33_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _34_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019601    0.000676    0.155260 ^ _33_/CLK (sg13cmos5l_dfrbpq_1)
+     4    0.012535    0.052740    0.177945    0.333205 v _33_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net7 (net)
+                      0.052748    0.000615    0.333820 v _16_/B (sg13cmos5l_nand3_1)
+     1    0.006023    0.047825    0.054111    0.387931 ^ _16_/Y (sg13cmos5l_nand3_1)
+                                                         _04_ (net)
+                      0.047826    0.000239    0.388170 ^ _17_/B (sg13cmos5l_xnor2_1)
+     1    0.002606    0.033413    0.054259    0.442430 v _17_/Y (sg13cmos5l_xnor2_1)
+                                                         _12_ (net)
+                      0.033413    0.000153    0.442582 v hold15/A (sg13cmos5l_dlygate4sd3_1)
+     1    0.002067    0.037814    0.394857    0.837439 v hold15/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net15 (net)
+                      0.037814    0.000071    0.837510 v _34_/D (sg13cmos5l_dfrbpq_1)
+                                              0.837510   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020251    0.000932    0.179372 ^ _34_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279372   clock uncertainty
+                                 -0.023856    0.255516   clock reconvergence pessimism
+                                 -0.042000    0.213516   library hold time
+                                              0.213516   data required time
+---------------------------------------------------------------------------------------------
+                                              0.213516   data required time
+                                             -0.837510   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.623994   slack (MET)
+
+
+Startpoint: _29_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _29_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019514    0.000922    0.155450 ^ _29_/CLK (sg13cmos5l_dfrbpq_1)
+     4    0.014778    0.073356    0.189412    0.344862 ^ _29_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net3 (net)
+                      0.073358    0.000503    0.345365 ^ hold21/A (sg13cmos5l_dlygate4sd3_1)
+     2    0.014165    0.084951    0.437977    0.783343 ^ hold21/X (sg13cmos5l_dlygate4sd3_1)
+                                                         net21 (net)
+                      0.084960    0.000874    0.784217 ^ _15_/B (sg13cmos5l_xor2_1)
+     1    0.002301    0.028253    0.063937    0.848154 v _15_/X (sg13cmos5l_xor2_1)
+                                                         _07_ (net)
+                      0.028254    0.000081    0.848234 v _29_/D (sg13cmos5l_dfrbpq_1)
+                                              0.848234   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020167    0.001173    0.179553 ^ _29_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279553   clock uncertainty
+                                 -0.024103    0.255450   clock reconvergence pessimism
+                                 -0.039224    0.216226   library hold time
+                                              0.216226   data required time
+---------------------------------------------------------------------------------------------
+                                              0.216226   data required time
+                                             -0.848234   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.632008   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _35_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253315    0.004073    4.211472 ^ _35_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.211472   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020252    0.000957    0.179397 ^ _35_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279397   clock uncertainty
+                                  0.000000    0.279397   clock reconvergence pessimism
+                                 -0.159780    0.119616   library removal time
+                                              0.119616   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119616   data required time
+                                             -4.211472   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.091856   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _34_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253371    0.005024    4.212423 ^ _34_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.212423   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020251    0.000932    0.179372 ^ _34_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279372   clock uncertainty
+                                  0.000000    0.279372   clock reconvergence pessimism
+                                 -0.159795    0.119577   library removal time
+                                              0.119577   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119577   data required time
+                                             -4.212423   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.092846   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _33_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253456    0.006199    4.213598 ^ _33_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.213598   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020250    0.000863    0.179303 ^ _33_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279303   clock uncertainty
+                                  0.000000    0.279303   clock reconvergence pessimism
+                                 -0.159817    0.119487   library removal time
+                                              0.119487   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119487   data required time
+                                             -4.213598   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.094112   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _32_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253527    0.007016    4.214415 ^ _32_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.214415   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026723    0.002670    0.111268 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.018119    0.020241    0.067172    0.178440 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.020247    0.000657    0.179097 ^ _32_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279097   clock uncertainty
+                                  0.000000    0.279097   clock reconvergence pessimism
+                                 -0.159835    0.119262   library removal time
+                                              0.119262   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119262   data required time
+                                             -4.214415   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.095152   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _31_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253642    0.008149    4.215549 ^ _31_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.215549   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020161    0.000924    0.179303 ^ _31_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279303   clock uncertainty
+                                  0.000000    0.279303   clock reconvergence pessimism
+                                 -0.159873    0.119429   library removal time
+                                              0.119429   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119429   data required time
+                                             -4.215549   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.096119   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _30_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253657    0.008288    4.215687 ^ _30_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.215687   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020162    0.000987    0.179367 ^ _30_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279367   clock uncertainty
+                                  0.000000    0.279367   clock reconvergence pessimism
+                                 -0.159877    0.119489   library removal time
+                                              0.119489   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119489   data required time
+                                             -4.215687   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.096198   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _29_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253678    0.008475    4.215875 ^ _29_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.215875   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020167    0.001173    0.179553 ^ _29_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279553   clock uncertainty
+                                  0.000000    0.279553   clock reconvergence pessimism
+                                 -0.159882    0.119671   library removal time
+                                              0.119671   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119671   data required time
+                                             -4.215875   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.096204   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _28_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002637    0.021594    0.002248    4.002247 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.021594    0.000000    4.002247 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.056901    0.253211    0.205151    4.207399 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.253680    0.008495    4.215894 ^ _28_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.215894   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.029401    0.047203    0.028087    0.028087 ^ clk (in)
+                                                         clk (net)
+                      0.047404    0.000000    0.028087 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.040666    0.026638    0.080511    0.108598 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.026727    0.002715    0.111313 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017753    0.020153    0.067066    0.178379 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.020166    0.001150    0.179529 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+                                  0.100000    0.279529   clock uncertainty
+                                  0.000000    0.279529   clock reconvergence pessimism
+                                 -0.159883    0.119646   library removal time
+                                              0.119646   data required time
+---------------------------------------------------------------------------------------------
+                                              0.119646   data required time
+                                             -4.215894   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.096247   slack (MET)
+
+
+Startpoint: _31_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[3] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019509    0.000725    0.155253 ^ _31_/CLK (sg13cmos5l_dfrbpq_1)
+     2    0.005623    0.029813    0.159846    0.315098 v _31_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net5 (net)
+                      0.029813    0.000359    0.315457 v output5/A (sg13cmos5l_buf_1)
+     1    0.007534    0.036235    0.071196    0.386654 v output5/X (sg13cmos5l_buf_1)
+                                                         led[3] (net)
+                      0.036235    0.000189    0.386843 v led[3] (out)
+                                              0.386843   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.386843   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.286842   slack (MET)
+
+
+Startpoint: _35_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[7] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019603    0.000751    0.155335 ^ _35_/CLK (sg13cmos5l_dfrbpq_1)
+     2    0.007680    0.036435    0.165315    0.320650 v _35_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net9 (net)
+                      0.036442    0.000481    0.321131 v output9/A (sg13cmos5l_buf_1)
+     1    0.007524    0.036384    0.073502    0.394633 v output9/X (sg13cmos5l_buf_1)
+                                                         led[7] (net)
+                      0.036384    0.000189    0.394822 v led[7] (out)
+                                              0.394822   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.394822   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.294822   slack (MET)
+
+
+Startpoint: _30_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[2] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019510    0.000775    0.155303 ^ _30_/CLK (sg13cmos5l_dfrbpq_1)
+     3    0.009289    0.041740    0.169377    0.324680 v _30_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net4 (net)
+                      0.041757    0.000747    0.325426 v output4/A (sg13cmos5l_buf_1)
+     1    0.007524    0.036531    0.075373    0.400799 v output4/X (sg13cmos5l_buf_1)
+                                                         led[2] (net)
+                      0.036531    0.000189    0.400988 v led[2] (out)
+                                              0.400988   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.400988   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.300988   slack (MET)
+
+
+Startpoint: _34_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[6] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019602    0.000730    0.155314 ^ _34_/CLK (sg13cmos5l_dfrbpq_1)
+     3    0.010212    0.044906    0.171909    0.327224 v _34_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net8 (net)
+                      0.044913    0.000521    0.327744 v output8/A (sg13cmos5l_buf_1)
+     1    0.007524    0.036618    0.076484    0.404228 v output8/X (sg13cmos5l_buf_1)
+                                                         led[6] (net)
+                      0.036618    0.000189    0.404417 v led[6] (out)
+                                              0.404417   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.404417   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.304417   slack (MET)
+
+
+Startpoint: _33_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[5] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019601    0.000676    0.155260 ^ _33_/CLK (sg13cmos5l_dfrbpq_1)
+     4    0.012535    0.052740    0.177945    0.333205 v _33_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net7 (net)
+                      0.052754    0.000770    0.333975 v output7/A (sg13cmos5l_buf_1)
+     1    0.007626    0.037170    0.079516    0.413491 v output7/X (sg13cmos5l_buf_1)
+                                                         led[5] (net)
+                      0.037170    0.000195    0.413686 v led[5] (out)
+                                              0.413686   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.413686   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.313685   slack (MET)
+
+
+Startpoint: _29_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[1] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019514    0.000922    0.155450 ^ _29_/CLK (sg13cmos5l_dfrbpq_1)
+     4    0.014809    0.060401    0.183987    0.339437 v _29_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net3 (net)
+                      0.060407    0.000608    0.340045 v output3/A (sg13cmos5l_buf_1)
+     1    0.007524    0.037047    0.081937    0.421982 v output3/X (sg13cmos5l_buf_1)
+                                                         led[1] (net)
+                      0.037047    0.000189    0.422171 v led[1] (out)
+                                              0.422171   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.422171   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.322171   slack (MET)
+
+
+Startpoint: _28_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[0] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024982    0.002049    0.094950 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015505    0.019504    0.059578    0.154528 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.019513    0.000903    0.155431 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+     4    0.015504    0.062869    0.185576    0.341007 v _28_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net2 (net)
+                      0.062891    0.001045    0.342051 v output2/A (sg13cmos5l_buf_1)
+     1    0.007524    0.037116    0.082811    0.424863 v output2/X (sg13cmos5l_buf_1)
+                                                         led[0] (net)
+                      0.037116    0.000189    0.425052 v led[0] (out)
+                                              0.425052   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.425052   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.325052   slack (MET)
+
+
+Startpoint: _32_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[4] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.026060    0.043842    0.022550    0.022550 ^ clk (in)
+                                                         clk (net)
+                      0.044002    0.000000    0.022550 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033984    0.024919    0.070352    0.092902 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.024980    0.002014    0.094916 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015870    0.019597    0.059668    0.154584 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.019599    0.000514    0.155098 ^ _32_/CLK (sg13cmos5l_dfrbpq_1)
+     5    0.016316    0.065522    0.187995    0.343093 v _32_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net6 (net)
+                      0.065529    0.000663    0.343756 v output6/A (sg13cmos5l_buf_1)
+     1    0.007798    0.038080    0.084472    0.428228 v output6/X (sg13cmos5l_buf_1)
+                                                         led[4] (net)
+                      0.038080    0.000201    0.428429 v led[4] (out)
+                                              0.428429   data arrival time
+
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  0.100000    0.100000   clock uncertainty
+                                  0.000000    0.100000   clock reconvergence pessimism
+                                 -4.000000   -3.900000   output external delay
+                                             -3.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             -3.900000   data required time
+                                             -0.428429   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.328428   slack (MET)
+
+
+

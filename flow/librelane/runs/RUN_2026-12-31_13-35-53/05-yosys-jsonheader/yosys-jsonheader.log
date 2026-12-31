@@ -1,0 +1,200 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)
+
+1. Executing Verilog-2005 frontend: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v
+Parsing SystemVerilog input from `/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v' to AST representation.
+Generating RTLIL representation for module `\sg13cmos5l_a21o_1'.
+Generating RTLIL representation for module `\sg13cmos5l_a21o_2'.
+Generating RTLIL representation for module `\sg13cmos5l_a21oi_1'.
+Generating RTLIL representation for module `\sg13cmos5l_a21oi_2'.
+Generating RTLIL representation for module `\sg13cmos5l_a221oi_1'.
+Generating RTLIL representation for module `\sg13cmos5l_a22oi_1'.
+Generating RTLIL representation for module `\sg13cmos5l_and2_1'.
+Generating RTLIL representation for module `\sg13cmos5l_and2_2'.
+Generating RTLIL representation for module `\sg13cmos5l_and3_1'.
+Generating RTLIL representation for module `\sg13cmos5l_and3_2'.
+Generating RTLIL representation for module `\sg13cmos5l_and4_1'.
+Generating RTLIL representation for module `\sg13cmos5l_and4_2'.
+Generating RTLIL representation for module `\sg13cmos5l_antennanp'.
+Generating RTLIL representation for module `\sg13cmos5l_buf_1'.
+Generating RTLIL representation for module `\sg13cmos5l_buf_16'.
+Generating RTLIL representation for module `\sg13cmos5l_buf_2'.
+Generating RTLIL representation for module `\sg13cmos5l_buf_4'.
+Generating RTLIL representation for module `\sg13cmos5l_buf_8'.
+Generating RTLIL representation for module `\sg13cmos5l_decap_4'.
+Generating RTLIL representation for module `\sg13cmos5l_decap_8'.
+Generating RTLIL representation for module `\sg13cmos5l_dfrbp_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dfrbp_2'.
+Generating RTLIL representation for module `\sg13cmos5l_dfrbpq_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dfrbpq_2'.
+Generating RTLIL representation for module `\sg13cmos5l_dlhq_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dlhr_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dlhrq_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dllr_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dllrq_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dlygate4sd1_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dlygate4sd2_1'.
+Generating RTLIL representation for module `\sg13cmos5l_dlygate4sd3_1'.
+Generating RTLIL representation for module `\sg13cmos5l_ebufn_2'.
+Generating RTLIL representation for module `\sg13cmos5l_ebufn_4'.
+Generating RTLIL representation for module `\sg13cmos5l_ebufn_8'.
+Generating RTLIL representation for module `\sg13cmos5l_einvn_2'.
+Generating RTLIL representation for module `\sg13cmos5l_einvn_4'.
+Generating RTLIL representation for module `\sg13cmos5l_einvn_8'.
+Generating RTLIL representation for module `\sg13cmos5l_fill_1'.
+Generating RTLIL representation for module `\sg13cmos5l_fill_2'.
+Generating RTLIL representation for module `\sg13cmos5l_fill_4'.
+Generating RTLIL representation for module `\sg13cmos5l_fill_8'.
+Generating RTLIL representation for module `\sg13cmos5l_inv_1'.
+Generating RTLIL representation for module `\sg13cmos5l_inv_16'.
+Generating RTLIL representation for module `\sg13cmos5l_inv_2'.
+Generating RTLIL representation for module `\sg13cmos5l_inv_4'.
+Generating RTLIL representation for module `\sg13cmos5l_inv_8'.
+Generating RTLIL representation for module `\sg13cmos5l_lgcp_1'.
+Generating RTLIL representation for module `\sg13cmos5l_mux2_1'.
+Generating RTLIL representation for module `\sg13cmos5l_mux2_2'.
+Generating RTLIL representation for module `\sg13cmos5l_mux4_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nand2_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nand2_2'.
+Generating RTLIL representation for module `\sg13cmos5l_nand2b_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nand2b_2'.
+Generating RTLIL representation for module `\sg13cmos5l_nand3_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nand3b_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nand4_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nor2_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nor2_2'.
+Generating RTLIL representation for module `\sg13cmos5l_nor2b_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nor2b_2'.
+Generating RTLIL representation for module `\sg13cmos5l_nor3_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nor3_2'.
+Generating RTLIL representation for module `\sg13cmos5l_nor4_1'.
+Generating RTLIL representation for module `\sg13cmos5l_nor4_2'.
+Generating RTLIL representation for module `\sg13cmos5l_o21ai_1'.
+Generating RTLIL representation for module `\sg13cmos5l_or2_1'.
+Generating RTLIL representation for module `\sg13cmos5l_or2_2'.
+Generating RTLIL representation for module `\sg13cmos5l_or3_1'.
+Generating RTLIL representation for module `\sg13cmos5l_or3_2'.
+Generating RTLIL representation for module `\sg13cmos5l_or4_1'.
+Generating RTLIL representation for module `\sg13cmos5l_or4_2'.
+Generating RTLIL representation for module `\sg13cmos5l_sdfbbp_1'.
+Generating RTLIL representation for module `\sg13cmos5l_sdfrbp_1'.
+Generating RTLIL representation for module `\sg13cmos5l_sdfrbp_2'.
+Generating RTLIL representation for module `\sg13cmos5l_sdfrbpq_1'.
+Generating RTLIL representation for module `\sg13cmos5l_sdfrbpq_2'.
+Generating RTLIL representation for module `\sg13cmos5l_sighold'.
+Generating RTLIL representation for module `\sg13cmos5l_slgcp_1'.
+Generating RTLIL representation for module `\sg13cmos5l_tiehi'.
+Generating RTLIL representation for module `\sg13cmos5l_tielo'.
+Generating RTLIL representation for module `\sg13cmos5l_xnor2_1'.
+Generating RTLIL representation for module `\sg13cmos5l_xor2_1'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v
+Parsing SystemVerilog input from `/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v' to AST representation.
+Generating RTLIL representation for module `\sg13cmos5l_Corner'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler1000'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler10000'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler200'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler2000'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler400'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler4000'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadAnalog'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadIOVdd'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadIOVss'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadIn'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadInOut16mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadInOut30mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadInOut4mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadOut16mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadOut30mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadOut4mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadTriOut16mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadTriOut30mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadTriOut4mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadVdd'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadVss'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut1000'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut10000'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut2000'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut4000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd1000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd10000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd2000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd4000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd1000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd10000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd2000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd4000'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv
+Parsing SystemVerilog input from `/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\eight_bit_counter'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+5. Executing AST frontend in derive mode using pre-parsed AST for module `\eight_bit_counter'.
+Generating RTLIL representation for module `\eight_bit_counter'.
+
+5.1. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+
+5.2. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+Removing unused module `$abstract\eight_bit_counter'.
+Removed 1 unused modules.
+Renaming module eight_bit_counter to eight_bit_counter.
+
+6. Executing PROC pass (convert processes to netlists).
+
+6.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$1 in module eight_bit_counter.
+Removed a total of 0 dead cases.
+
+6.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+6.4. Executing PROC_INIT pass (extract init attributes).
+
+6.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$1'.
+
+6.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+6.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$1'.
+     1/1: $0\counter[7:0]
+
+6.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+6.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\eight_bit_counter.\counter' using process `\eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$1'.
+  created $adff cell `$procdff$8' with positive edge clock and positive level reset.
+
+6.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$1'.
+Cleaned up 0 empty switches.
+
+6.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+<suppressed ~2 debug messages>
+
+7. Executing FLATTEN pass (flatten design).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+Removed 2 unused cells and 5 unused wires.
+<suppressed ~4 debug messages>

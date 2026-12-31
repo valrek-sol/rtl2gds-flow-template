@@ -1,0 +1,939 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)
+
+1. Executing Liberty frontend: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz
+Imported 84 cell types from liberty file.
+
+2. Executing Liberty frontend: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz
+Imported 34 cell types from liberty file.
+[INFO] Using SDC file '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+3. Executing Verilog-2005 frontend: /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv
+Parsing SystemVerilog input from `/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\eight_bit_counter'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+5. Executing AST frontend in derive mode using pre-parsed AST for module `\eight_bit_counter'.
+Generating RTLIL representation for module `\eight_bit_counter'.
+
+5.1. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+
+5.2. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+Removing unused module `$abstract\eight_bit_counter'.
+Removed 1 unused modules.
+Renaming module eight_bit_counter to eight_bit_counter.
+
+6. Executing ATTRMAP pass (move or copy attributes).
+
+7. Executing TRIBUF pass.
+
+8. Executing HIERARCHY pass (managing design hierarchy).
+
+8.1. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+
+8.2. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+Removed 0 unused modules.
+
+9. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+10. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$152 in module eight_bit_counter.
+Removed a total of 0 dead cases.
+
+11. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+12. Executing PROC_INIT pass (extract init attributes).
+
+13. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$152'.
+
+14. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+15. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$152'.
+     1/1: $0\counter[7:0]
+
+16. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+17. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\eight_bit_counter.\counter' using process `\eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$152'.
+  created $adff cell `$procdff$159' with positive edge clock and positive level reset.
+
+18. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+19. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10$proc$152'.
+Cleaned up 0 empty switches.
+
+20. Executing CHECK pass (checking for obvious problems).
+Checking module eight_bit_counter...
+Found and reported 0 problems.
+
+21. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+<suppressed ~2 debug messages>
+
+22. Executing FLATTEN pass (flatten design).
+
+23. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+Removed 2 unused cells and 4 unused wires.
+<suppressed ~3 debug messages>
+
+25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eight_bit_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eight_bit_counter.
+Performed a total of 0 changes.
+
+29. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+30. Executing OPT_DFF pass (perform DFF optimizations).
+
+31. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+32. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+33. Executing FSM pass (extract and optimize FSM).
+
+33.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+33.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+33.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+33.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+33.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+33.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+33.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+33.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+34. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+35. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+36. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eight_bit_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+37. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eight_bit_counter.
+Performed a total of 0 changes.
+
+38. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+39. Executing OPT_DFF pass (perform DFF optimizations).
+
+40. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+41. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+42. Executing WREDUCE pass (reducing word size of cells).
+Removed top 7 bits (of 8) from port B of cell eight_bit_counter.$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14$add$154 ($add).
+
+43. Executing PEEPOPT pass (run peephole optimizers).
+
+44. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+45. Executing BOOTH pass (map to Booth multipliers).
+Mapped 0 multipliers.
+
+46. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module eight_bit_counter:
+  creating $macc model for $/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14$add$154 ($add).
+  creating $alu model for $macc $/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14$add$154.
+  creating $alu cell for $/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14$add$154: $auto$alumacc.cc:578:replace_alu$160
+  created 1 $alu and 0 $macc cells.
+
+47. Executing ARITH_TREE pass.
+
+48. Executing SHARE pass (SAT-based resource sharing).
+
+49. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+50. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+51. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eight_bit_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+52. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eight_bit_counter.
+Performed a total of 0 changes.
+
+53. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+54. Executing OPT_DFF pass (perform DFF optimizations).
+
+55. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+56. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+57. Executing MEMORY pass.
+
+57.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+57.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+57.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+57.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+57.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+57.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+57.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+57.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+57.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+57.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+58. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+59. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+60. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+61. Executing OPT_DFF pass (perform DFF optimizations).
+
+62. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+63. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+64. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+65. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+66. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eight_bit_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+67. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eight_bit_counter.
+Performed a total of 0 changes.
+
+68. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 2 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+69. Executing OPT_SHARE pass.
+
+70. Executing OPT_DFF pass (perform DFF optimizations).
+
+71. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+72. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+73. Executing TECHMAP pass (map to technology primitives).
+
+73.1. Executing Verilog-2005 frontend: /foss/tools/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/foss/tools/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+73.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $adff.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+No more expansions possible.
+<suppressed ~239 debug messages>
+
+74. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+<suppressed ~67 debug messages>
+
+75. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 35 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Computing hashes of 34 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+76. Executing OPT_DFF pass (perform DFF optimizations).
+
+77. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+Removed 10 unused cells and 58 unused wires.
+<suppressed ~11 debug messages>
+
+78. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+79. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 24 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+80. Executing OPT_DFF pass (perform DFF optimizations).
+
+81. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+82. Executing ABC pass (technology mapping using ABC).
+
+82.1. Summary of detected clock domains:
+  24 cells in clk=\clk, en={ }, arst=!\rst_n, srst={ }
+
+82.2. Extracting gate netlist of module `\eight_bit_counter' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, asynchronously reset by !\rst_n
+
+82.2.1. Executed ABC.
+Extracted 16 gates and 24 wires to a netlist network with 8 inputs and 8 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Dec 12 2026 17:41:00)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 07> echo YOSYS_ABC_END
+
+82.2.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        5
+ABC RESULTS:              NAND cells:        1
+ABC RESULTS:               NOT cells:        1
+ABC RESULTS:              XNOR cells:        1
+ABC RESULTS:               XOR cells:        6
+ABC RESULTS:        internal signals:        8
+ABC RESULTS:           input signals:        8
+ABC RESULTS:          output signals:        8
+Removing temp directory.
+Removing global temp directory.
+
+83. Executing OPT pass (performing simple optimizations).
+
+83.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+83.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 22 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+83.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+83.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+Removed 0 unused cells and 19 unused wires.
+<suppressed ~1 debug messages>
+
+83.5. Finished fast OPT passes.
+
+84. Executing HIERARCHY pass (managing design hierarchy).
+
+84.1. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+
+84.2. Analyzing design hierarchy..
+Top module:  \eight_bit_counter
+Removed 0 unused modules.
+
+85. Executing CHECK pass (checking for obvious problems).
+Checking module eight_bit_counter...
+Found and reported 0 problems.
+
+86. Printing statistics.
+
+=== eight_bit_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       12 wires
+       40 wire bits
+        4 public wires
+       18 public wire bits
+        3 ports
+       10 port bits
+       22 cells
+        5   $_AND_
+        8   $_DFF_PN0_
+        1   $_NAND_
+        1   $_NOT_
+        1   $_XNOR_
+        6   $_XOR_
+
+87. Executing OPT pass (performing simple optimizations).
+
+87.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+87.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 22 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+87.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \eight_bit_counter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+87.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \eight_bit_counter.
+Performed a total of 0 changes.
+
+87.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\eight_bit_counter'.
+Computing hashes of 22 cells of `\eight_bit_counter'.
+Finding duplicate cells in `\eight_bit_counter'.
+Removed a total of 0 cells.
+
+87.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+87.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+
+87.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eight_bit_counter.
+
+87.9. Finished fast OPT passes. (There is nothing left to do.)
+
+88. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+{
+   "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)",
+   "invocation": "stat -json -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz ",
+   "modules": {
+      "\\eight_bit_counter": {
+         "num_wires":         11,
+         "num_wire_bits":     32,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_AND_": 5,
+            "$_DFF_PN0_": 8,
+            "$_NAND_": 1,
+            "$_NOT_": 1,
+            "$_XNOR_": 1,
+            "$_XOR_": 6
+         }
+      }
+   },
+      "design": {
+         "num_wires":         11,
+         "num_wire_bits":     32,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_AND_": 5,
+            "$_DFF_PN0_": 8,
+            "$_NAND_": 1,
+            "$_NOT_": 1,
+            "$_XNOR_": 1,
+            "$_XOR_": 6
+         }
+      }
+}
+
+89. Printing statistics.
+
+=== eight_bit_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+       32 wire bits
+        3 public wires
+       10 public wire bits
+        3 ports
+       10 port bits
+       22 cells
+        5   $_AND_
+        8   $_DFF_PN0_
+        1   $_NAND_
+        1   $_NOT_
+        1   $_XNOR_
+        6   $_XOR_
+
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFF_PN0_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/foss/pdks/ihp-sg13cmos5l/libs.tech/librelane/sg13cmos5l_stdcell/tribuff_map.v'…
+
+90. Executing TECHMAP pass (map to technology primitives).
+
+90.1. Executing Verilog-2005 frontend: /foss/pdks/ihp-sg13cmos5l/libs.tech/librelane/sg13cmos5l_stdcell/tribuff_map.v
+Parsing Verilog input from `/foss/pdks/ihp-sg13cmos5l/libs.tech/librelane/sg13cmos5l_stdcell/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `$_TBUF_'.
+Successfully finished Verilog frontend.
+
+90.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+91. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/foss/pdks/ihp-sg13cmos5l/libs.tech/librelane/sg13cmos5l_stdcell/latch_map.v'…
+
+92. Executing TECHMAP pass (map to technology primitives).
+
+92.1. Executing Verilog-2005 frontend: /foss/pdks/ihp-sg13cmos5l/libs.tech/librelane/sg13cmos5l_stdcell/latch_map.v
+Parsing Verilog input from `/foss/pdks/ihp-sg13cmos5l/libs.tech/librelane/sg13cmos5l_stdcell/latch_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_PN0_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Generating RTLIL representation for module `$_DLATCH_NN0_'.
+Successfully finished Verilog frontend.
+
+92.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~6 debug messages>
+
+93. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+94. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+  cell sg13cmos5l_dfrbpq_1 (noninv, pins=4, area=48.99) is a direct match for cell type $_DFF_PN0_.
+  cell sg13cmos5l_dlhq_1 (noninv, pins=3, area=30.84) is a direct match for cell type $_DLATCH_P_.
+  cell sg13cmos5l_dllrq_1 (noninv, pins=4, area=29.03) is a direct match for cell type $_DLATCH_NN0_.
+  cell sg13cmos5l_dlhrq_1 (noninv, pins=4, area=27.22) is a direct match for cell type $_DLATCH_PN0_.
+  final dff/dlatch cell mappings:
+    unmapped dff/dlatch cell: $_DFF_N_
+    unmapped dff/dlatch cell: $_DFF_P_
+    unmapped dff/dlatch cell: $_DFF_NN0_
+    unmapped dff/dlatch cell: $_DFF_NN1_
+    unmapped dff/dlatch cell: $_DFF_NP0_
+    unmapped dff/dlatch cell: $_DFF_NP1_
+    \sg13cmos5l_dfrbpq_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DFF_PN1_
+    unmapped dff/dlatch cell: $_DFF_PP0_
+    unmapped dff/dlatch cell: $_DFF_PP1_
+    unmapped dff/dlatch cell: $_DFFE_NN_
+    unmapped dff/dlatch cell: $_DFFE_NP_
+    unmapped dff/dlatch cell: $_DFFE_PN_
+    unmapped dff/dlatch cell: $_DFFE_PP_
+    unmapped dff/dlatch cell: $_DFFSR_NNN_
+    unmapped dff/dlatch cell: $_DFFSR_NNP_
+    unmapped dff/dlatch cell: $_DFFSR_NPN_
+    unmapped dff/dlatch cell: $_DFFSR_NPP_
+    unmapped dff/dlatch cell: $_DFFSR_PNN_
+    unmapped dff/dlatch cell: $_DFFSR_PNP_
+    unmapped dff/dlatch cell: $_DFFSR_PPN_
+    unmapped dff/dlatch cell: $_DFFSR_PPP_
+    unmapped dff/dlatch cell: $_DLATCH_N_
+    \sg13cmos5l_dlhq_1 _DLATCH_P_ (.D( D), .GATE( E), .Q( Q));
+    \sg13cmos5l_dllrq_1 _DLATCH_NN0_ (.D( D), .GATE_N( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_NN1_
+    unmapped dff/dlatch cell: $_DLATCH_NP0_
+    unmapped dff/dlatch cell: $_DLATCH_NP1_
+    \sg13cmos5l_dlhrq_1 _DLATCH_PN0_ (.D( D), .GATE( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_PN1_
+    unmapped dff/dlatch cell: $_DLATCH_PP0_
+    unmapped dff/dlatch cell: $_DLATCH_PP1_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPP_
+
+94.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+<suppressed ~4 debug messages>
+Mapping DFF/DLATCH cells in module `\eight_bit_counter':
+  mapped 8 $_DFF_PN0_ cells to \sg13cmos5l_dfrbpq_1 cells.
+{
+   "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)",
+   "invocation": "stat -json -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz ",
+   "modules": {
+      "\\eight_bit_counter": {
+         "num_wires":         11,
+         "num_wire_bits":     32,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "area":              391.910400,
+         "sequential_area":    391.910400,
+         "num_cells_by_type": {
+            "$_AND_": 5,
+            "$_NAND_": 1,
+            "$_NOT_": 1,
+            "$_XNOR_": 1,
+            "$_XOR_": 6,
+            "sg13cmos5l_dfrbpq_1": 8
+         }
+      }
+   },
+      "design": {
+         "num_wires":         11,
+         "num_wire_bits":     32,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "area":              391.910400,
+         "sequential_area":    391.910400,
+         "num_cells_by_type": {
+            "$_AND_": 5,
+            "$_NAND_": 1,
+            "$_NOT_": 1,
+            "$_XNOR_": 1,
+            "$_XOR_": 6,
+            "sg13cmos5l_dfrbpq_1": 8
+         }
+      }
+}
+
+95. Printing statistics.
+
+=== eight_bit_counter ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       11        - wires
+       32        - wire bits
+        3        - public wires
+       10        - public wire bits
+        3        - ports
+       10        - port bits
+       22   391.91 cells
+        5        -   $_AND_
+        1        -   $_NAND_
+        1        -   $_NOT_
+        1        -   $_XNOR_
+        6        -   $_XOR_
+        8   391.91   sg13cmos5l_dfrbpq_1
+
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\eight_bit_counter': 391.910400
+     of which used for sequential elements: 391.910400 (100.00%)
+
+[INFO] Using generated ABC strategy script '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/06-yosys-synthesis/DELAY_4.abc'…
+
+96. Executing ABC pass (technology mapping using ABC).
+
+96.1. Summary of detected clock domains:
+  22 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+96.2. Extracting gate netlist of module `\eight_bit_counter' to `/tmp/yosys-abc-Uw0PAz/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+96.2.1. Executed ABC.
+Extracted 14 gates and 22 wires to a netlist network with 8 inputs and 8 outputs.
+Running ABC script: /tmp/yosys-abc-Uw0PAz/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Dec 12 2026 17:41:00)
+ABC: abc 01> empty
+ABC: abc 01> source /tmp/yosys-abc-Uw0PAz/abc.script
+ABC: + read_blif /tmp/yosys-abc-Uw0PAz/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_9cd86393.scl 
+ABC: + read_constr -v /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sg13cmos5l_buf_4".
+ABC: Setting output load to be 6.000000.
+ABC: + source /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/06-yosys-synthesis/DELAY_4.abc 
+ABC: WireLoad = "0_1k"  Gates =     14 (  7.1 %)   Cap =  9.7 ff (  0.0 %)   Area =      166.92 (100.0 %)   Delay =   307.71 ps  ( 21.4 %)               
+ABC: WireLoad = "none"  Gates =     14 (  7.1 %)   Cap =  8.4 ff (  0.0 %)   Area =      166.92 (100.0 %)   Delay =   294.36 ps  ( 21.4 %)               
+ABC: Path  0 --       4 : 0    2 pi                 A =   0.00  Df =   5.1   -0.8 ps  S =  18.3 ps  Cin =  0.0 ff  Cout =   8.8 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --      23 : 4    4 sg13cmos5l_and4_2  A =  16.33  Df = 135.2  -56.3 ps  S =  45.7 ps  Cin =  2.6 ff  Cout =  15.3 ff  Cmax = 600.0 ff  G =  567  
+ABC: Path  2 --      29 : 4    1 sg13cmos5l_nand4_1 A =  10.89  Df = 217.0  -99.5 ps  S =  65.3 ps  Cin =  3.1 ff  Cout =   5.4 ff  Cmax = 300.0 ff  G =  170  
+ABC: Path  3 --      30 : 2    1 sg13cmos5l_xnor2_1 A =  14.52  Df = 294.4 -106.8 ps  S =  61.6 ps  Cin =  5.7 ff  Cout =   6.0 ff  Cmax = 300.0 ff  G =  105  
+ABC: Start-point = pi3 (\led [3]).  End-point = po7 ($auto$alumacc.cc:578:replace_alu$160.Y [7]).
+ABC: netlist                       : i/o =    8/    8  lat =    0  nd =    14  edge =     33  area =166.96  delay = 3.00  lev = 3
+ABC: + write_blif /tmp/yosys-abc-Uw0PAz/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 05> echo YOSYS_ABC_END
+
+96.2.2. Re-integrating ABC results.
+ABC RESULTS:   sg13cmos5l_and4_2 cells:        1
+ABC RESULTS:   sg13cmos5l_inv_1 cells:        1
+ABC RESULTS:   sg13cmos5l_nand2_1 cells:        2
+ABC RESULTS:   sg13cmos5l_nand3_1 cells:        2
+ABC RESULTS:   sg13cmos5l_nand4_1 cells:        1
+ABC RESULTS:   sg13cmos5l_xnor2_1 cells:        5
+ABC RESULTS:   sg13cmos5l_xor2_1 cells:        2
+ABC RESULTS:        internal signals:        6
+ABC RESULTS:           input signals:        8
+ABC RESULTS:          output signals:        8
+Removing temp directory.
+Removing global temp directory.
+
+97. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+Removed 0 unused cells and 22 unused wires.
+<suppressed ~1 debug messages>
+
+98. Executing SETUNDEF pass (replace undef values with defined constants).
+
+99. Executing HILOMAP pass (mapping to constant drivers).
+
+100. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+101. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eight_bit_counter..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+102. Executing INSBUF pass (insert buffer cells for connected wires).
+
+103. Executing CHECK pass (checking for obvious problems).
+Checking module eight_bit_counter...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)",
+   "invocation": "stat -json -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz ",
+   "modules": {
+      "\\eight_bit_counter": {
+         "num_wires":         17,
+         "num_wire_bits":     24,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "area":              558.835200,
+         "sequential_area":    391.910400,
+         "num_cells_by_type": {
+            "sg13cmos5l_and4_2": 1,
+            "sg13cmos5l_dfrbpq_1": 8,
+            "sg13cmos5l_inv_1": 1,
+            "sg13cmos5l_nand2_1": 2,
+            "sg13cmos5l_nand3_1": 2,
+            "sg13cmos5l_nand4_1": 1,
+            "sg13cmos5l_xnor2_1": 5,
+            "sg13cmos5l_xor2_1": 2
+         }
+      }
+   },
+      "design": {
+         "num_wires":         17,
+         "num_wire_bits":     24,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "area":              558.835200,
+         "sequential_area":    391.910400,
+         "num_cells_by_type": {
+            "sg13cmos5l_and4_2": 1,
+            "sg13cmos5l_dfrbpq_1": 8,
+            "sg13cmos5l_inv_1": 1,
+            "sg13cmos5l_nand2_1": 2,
+            "sg13cmos5l_nand3_1": 2,
+            "sg13cmos5l_nand4_1": 1,
+            "sg13cmos5l_xnor2_1": 5,
+            "sg13cmos5l_xor2_1": 2
+         }
+      }
+}
+
+104. Printing statistics.
+
+=== eight_bit_counter ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       17        - wires
+       24        - wire bits
+        3        - public wires
+       10        - public wire bits
+        3        - ports
+       10        - port bits
+       22  558.835 cells
+        1    16.33   sg13cmos5l_and4_2
+        8   391.91   sg13cmos5l_dfrbpq_1
+        1    5.443   sg13cmos5l_inv_1
+        2   14.515   sg13cmos5l_nand2_1
+        2   18.144   sg13cmos5l_nand3_1
+        1   10.886   sg13cmos5l_nand4_1
+        5   72.576   sg13cmos5l_xnor2_1
+        2    29.03   sg13cmos5l_xor2_1
+
+   Chip area for module '\eight_bit_counter': 558.835200
+     of which used for sequential elements: 391.910400 (70.13%)
+
+105. Executing Verilog backend.
+Dumping module `\eight_bit_counter'.
+
+106. Executing JSON backend.

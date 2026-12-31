@@ -1,0 +1,93 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)
+
+-- Running command `
+                    verilog_defines -DUSE_POWER_PINS;
+read_verilog -sv -lib /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v;
+
+                    blackbox;
+                    write_verilog -noattr -noexpr -nohex -nodec -defparam -blackboxes /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v;
+                    ' --
+
+1. Executing Verilog-2005 frontend: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v
+Parsing SystemVerilog input from `/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v' to AST representation.
+Generating RTLIL representation for module `\sg13cmos5l_Corner'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler200'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler400'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler1000'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler2000'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler4000'.
+Generating RTLIL representation for module `\sg13cmos5l_Filler10000'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut1000'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut2000'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut4000'.
+Generating RTLIL representation for module `\sg13cmos5l_Powercut10000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd1000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd2000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd4000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutIOVdd10000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd1000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd2000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd4000'.
+Generating RTLIL representation for module `\sg13cmos5l_PowercutVdd10000'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadIn'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadOut4mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadOut16mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadOut30mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadTriOut4mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadTriOut16mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadTriOut30mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadInOut4mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadInOut16mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadInOut30mA'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadAnalog'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadIOVss'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadIOVdd'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadVss'.
+Generating RTLIL representation for module `\sg13cmos5l_IOPadVdd'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog backend.
+Dumping module `\sg13cmos5l_Corner'.
+Dumping module `\sg13cmos5l_Filler1000'.
+Dumping module `\sg13cmos5l_Filler10000'.
+Dumping module `\sg13cmos5l_Filler200'.
+Dumping module `\sg13cmos5l_Filler2000'.
+Dumping module `\sg13cmos5l_Filler400'.
+Dumping module `\sg13cmos5l_Filler4000'.
+Dumping module `\sg13cmos5l_IOPadAnalog'.
+Dumping module `\sg13cmos5l_IOPadIOVdd'.
+Dumping module `\sg13cmos5l_IOPadIOVss'.
+Dumping module `\sg13cmos5l_IOPadIn'.
+Dumping module `\sg13cmos5l_IOPadInOut16mA'.
+Dumping module `\sg13cmos5l_IOPadInOut30mA'.
+Dumping module `\sg13cmos5l_IOPadInOut4mA'.
+Dumping module `\sg13cmos5l_IOPadOut16mA'.
+Dumping module `\sg13cmos5l_IOPadOut30mA'.
+Dumping module `\sg13cmos5l_IOPadOut4mA'.
+Dumping module `\sg13cmos5l_IOPadTriOut16mA'.
+Dumping module `\sg13cmos5l_IOPadTriOut30mA'.
+Dumping module `\sg13cmos5l_IOPadTriOut4mA'.
+Dumping module `\sg13cmos5l_IOPadVdd'.
+Dumping module `\sg13cmos5l_IOPadVss'.
+Dumping module `\sg13cmos5l_Powercut1000'.
+Dumping module `\sg13cmos5l_Powercut10000'.
+Dumping module `\sg13cmos5l_Powercut2000'.
+Dumping module `\sg13cmos5l_Powercut4000'.
+Dumping module `\sg13cmos5l_PowercutIOVdd1000'.
+Dumping module `\sg13cmos5l_PowercutIOVdd10000'.
+Dumping module `\sg13cmos5l_PowercutIOVdd2000'.
+Dumping module `\sg13cmos5l_PowercutIOVdd4000'.
+Dumping module `\sg13cmos5l_PowercutVdd1000'.
+Dumping module `\sg13cmos5l_PowercutVdd10000'.
+Dumping module `\sg13cmos5l_PowercutVdd2000'.
+Dumping module `\sg13cmos5l_PowercutVdd4000'.
+
+End of script. Logfile hash: 0813a4b0fe, time: 0.01s, user: 0.01s, system: 0.00s, MEM: 42.40 MB peak
+Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 82% 2x read_verilog (0 sec), 9% 2x write_verilog (0 sec), ...

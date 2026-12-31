@@ -1,0 +1,206 @@
+Netgen 1.5.336 compiled on Sat Dec 12 05:29:29 PM CET 2026
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning:  A case-insensitive file has been read and so the	verilog file must be treated case-insensitive to match.
+Reading SPICE netlist file '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/spice/sg13cmos5l_stdcell.spice'...
+Call to undefined subcircuit sg13_lv_nmos
+Creating placeholder cell definition.
+Call to undefined subcircuit sg13_lv_pmos
+Creating placeholder cell definition.
+Call to undefined subcircuit dantenna
+Creating placeholder cell definition.
+Call to undefined subcircuit dpantenna
+Creating placeholder cell definition.
+Reading SPICE netlist file '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/spice/sg13cmos5l_io.spice'...
+Call to undefined subcircuit ptap1
+Creating placeholder cell definition.
+Call to undefined subcircuit sg13_hv_nmos
+Creating placeholder cell definition.
+Call to undefined subcircuit rppd
+Creating placeholder cell definition.
+Call to undefined subcircuit sg13_hv_pmos
+Creating placeholder cell definition.
+Reading Verilog netlist file '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/52-openroad-fillinsertion/eight_bit_counter.pnl.v'...
+Warning:  A case-insensitive file has been read and so the	verilog file must be treated case-insensitive to match.
+Treating empty subcircuits as black-box cells
+Generating JSON file result
+
+Reading setup file /usr/local/lib/python3.12/dist-packages/librelane/scripts/netgen/setup.tcl
+
+No property w found for device r
+No property l found for device r
+Model ptap1 pin 1 == 2
+No property w found for device ptap1
+No property l found for device ptap1
+No property l found for device ptap1
+No property w found for device ptap1
+No property l found for device ptap1
+No property w found for device ptap1
+No property b found for device ptap1
+No property mm_ok found for device ptap1
+Model rppd pin 1 == 2
+No property b found for device rppd
+No property mm_ok found for device rppd
+Model sg13_hv_nmos pin 1 == 3
+No property trise found for device sg13_hv_nmos
+No property z1 found for device sg13_hv_nmos
+No property z2 found for device sg13_hv_nmos
+No property wmin found for device sg13_hv_nmos
+No property rfmode found for device sg13_hv_nmos
+No property mm_ok found for device sg13_hv_nmos
+No property pre_layout found for device sg13_hv_nmos
+Model sg13_hv_pmos pin 1 == 3
+No property trise found for device sg13_hv_pmos
+No property z1 found for device sg13_hv_pmos
+No property z2 found for device sg13_hv_pmos
+No property wmin found for device sg13_hv_pmos
+No property rfmode found for device sg13_hv_pmos
+No property mm_ok found for device sg13_hv_pmos
+No property pre_layout found for device sg13_hv_pmos
+Model sg13_lv_nmos pin 1 == 3
+No property trise found for device sg13_lv_nmos
+No property z1 found for device sg13_lv_nmos
+No property z2 found for device sg13_lv_nmos
+No property wmin found for device sg13_lv_nmos
+No property rfmode found for device sg13_lv_nmos
+No property mm_ok found for device sg13_lv_nmos
+No property pre_layout found for device sg13_lv_nmos
+Model sg13_lv_pmos pin 1 == 3
+No property trise found for device sg13_lv_pmos
+No property z1 found for device sg13_lv_pmos
+No property z2 found for device sg13_lv_pmos
+No property wmin found for device sg13_lv_pmos
+No property rfmode found for device sg13_lv_pmos
+No property mm_ok found for device sg13_lv_pmos
+No property pre_layout found for device sg13_lv_pmos
+No property DEV_A found for device dantenna
+No property DEV_P found for device dantenna
+No property DEV_C found for device dantenna
+No property DEV_A found for device dpantenna
+No property DEV_P found for device dpantenna
+No property DEV_C found for device dpantenna
+Comparison output logged to file /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/70-netgen-lvs/reports/lvs.netgen.rpt
+Logging to file "/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/70-netgen-lvs/reports/lvs.netgen.rpt" enabled
+Circuit sg13cmos5l_decap_8 contains no devices.
+Circuit sg13cmos5l_buf_1 contains no devices.
+Circuit sg13cmos5l_dlygate4sd3_1 contains no devices.
+Circuit sg13cmos5l_decap_4 contains no devices.
+Circuit sg13cmos5l_dfrbpq_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sg13cmos5l_fill_2'
+Circuit sg13cmos5l_fill_2 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+Contents of circuit 2:  Circuit: 'sg13cmos5l_fill_2'
+Circuit sg13cmos5l_fill_2 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+
+Circuit sg13cmos5l_fill_2 contains no devices.
+Circuit sg13cmos5l_xnor2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sg13cmos5l_fill_1'
+Circuit sg13cmos5l_fill_1 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+Contents of circuit 2:  Circuit: 'sg13cmos5l_fill_1'
+Circuit sg13cmos5l_fill_1 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+
+Circuit sg13cmos5l_fill_1 contains no devices.
+Circuit sg13cmos5l_nand2_1 contains no devices.
+Circuit sg13cmos5l_xor2_1 contains no devices.
+Circuit sg13cmos5l_buf_16 contains no devices.
+Circuit sg13cmos5l_and4_2 contains no devices.
+Circuit sg13cmos5l_nand3_1 contains no devices.
+Circuit sg13cmos5l_nand4_1 contains no devices.
+Circuit sg13cmos5l_inv_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'eight_bit_counter'
+Circuit eight_bit_counter contains 1008 device instances.
+  Class: sg13cmos5l_decap_8    instances: 917
+  Class: sg13cmos5l_xor2_1     instances:   2
+  Class: sg13cmos5l_buf_1      instances:   9
+  Class: sg13cmos5l_dfrbpq_1   instances:   8
+  Class: sg13cmos5l_buf_16     instances:   3
+  Class: sg13cmos5l_fill_2     instances:  18
+  Class: sg13cmos5l_nand2_1    instances:   2
+  Class: sg13cmos5l_xnor2_1    instances:   5
+  Class: sg13cmos5l_decap_4    instances:  13
+  Class: sg13cmos5l_fill_1     instances:  13
+  Class: sg13cmos5l_inv_1      instances:   1
+  Class: sg13cmos5l_dlygate4sd3_1 instances:  13
+  Class: sg13cmos5l_nand3_1    instances:   2
+  Class: sg13cmos5l_nand4_1    instances:   1
+  Class: sg13cmos5l_and4_2     instances:   1
+Circuit contains 51 nets.
+Contents of circuit 2:  Circuit: 'eight_bit_counter'
+Circuit eight_bit_counter contains 1008 device instances.
+  Class: sg13cmos5l_decap_8    instances: 917
+  Class: sg13cmos5l_xor2_1     instances:   2
+  Class: sg13cmos5l_buf_1      instances:   9
+  Class: sg13cmos5l_dfrbpq_1   instances:   8
+  Class: sg13cmos5l_buf_16     instances:   3
+  Class: sg13cmos5l_fill_2     instances:  18
+  Class: sg13cmos5l_nand2_1    instances:   2
+  Class: sg13cmos5l_xnor2_1    instances:   5
+  Class: sg13cmos5l_decap_4    instances:  13
+  Class: sg13cmos5l_fill_1     instances:  13
+  Class: sg13cmos5l_inv_1      instances:   1
+  Class: sg13cmos5l_dlygate4sd3_1 instances:  13
+  Class: sg13cmos5l_nand3_1    instances:   2
+  Class: sg13cmos5l_nand4_1    instances:   1
+  Class: sg13cmos5l_and4_2     instances:   1
+Circuit contains 51 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'eight_bit_counter'
+Circuit eight_bit_counter contains 51 device instances.
+  Class: sg13cmos5l_decap_8    instances:   1
+  Class: sg13cmos5l_xor2_1     instances:   2
+  Class: sg13cmos5l_buf_1      instances:   9
+  Class: sg13cmos5l_dfrbpq_1   instances:   8
+  Class: sg13cmos5l_buf_16     instances:   3
+  Class: sg13cmos5l_fill_2     instances:   1
+  Class: sg13cmos5l_nand2_1    instances:   2
+  Class: sg13cmos5l_xnor2_1    instances:   5
+  Class: sg13cmos5l_decap_4    instances:   1
+  Class: sg13cmos5l_fill_1     instances:   1
+  Class: sg13cmos5l_inv_1      instances:   1
+  Class: sg13cmos5l_dlygate4sd3_1 instances:  13
+  Class: sg13cmos5l_nand3_1    instances:   2
+  Class: sg13cmos5l_nand4_1    instances:   1
+  Class: sg13cmos5l_and4_2     instances:   1
+Circuit contains 51 nets.
+Contents of circuit 2:  Circuit: 'eight_bit_counter'
+Circuit eight_bit_counter contains 51 device instances.
+  Class: sg13cmos5l_decap_8    instances:   1
+  Class: sg13cmos5l_xor2_1     instances:   2
+  Class: sg13cmos5l_buf_1      instances:   9
+  Class: sg13cmos5l_dfrbpq_1   instances:   8
+  Class: sg13cmos5l_buf_16     instances:   3
+  Class: sg13cmos5l_fill_2     instances:   1
+  Class: sg13cmos5l_nand2_1    instances:   2
+  Class: sg13cmos5l_xnor2_1    instances:   5
+  Class: sg13cmos5l_decap_4    instances:   1
+  Class: sg13cmos5l_fill_1     instances:   1
+  Class: sg13cmos5l_inv_1      instances:   1
+  Class: sg13cmos5l_dlygate4sd3_1 instances:  13
+  Class: sg13cmos5l_nand3_1    instances:   2
+  Class: sg13cmos5l_nand4_1    instances:   1
+  Class: sg13cmos5l_and4_2     instances:   1
+Circuit contains 51 nets.
+
+Circuit 1 contains 51 devices, Circuit 2 contains 51 devices.
+Circuit 1 contains 51 nets,    Circuit 2 contains 51 nets.
+
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (1): sg13cmos5l_decap_8 sg13cmos5l_buf_1 sg13cmos5l_dlygate4sd3_1 sg13cmos5l_decap_4 sg13cmos5l_dfrbpq_1 sg13cmos5l_xnor2_1 sg13cmos5l_nand2_1 sg13cmos5l_xor2_1 sg13cmos5l_buf_16 sg13cmos5l_and4_2 sg13cmos5l_nand3_1 sg13cmos5l_nand4_1 sg13cmos5l_inv_1
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/70-netgen-lvs/reports/lvs.netgen.rpt" disabled
+LVS Done.

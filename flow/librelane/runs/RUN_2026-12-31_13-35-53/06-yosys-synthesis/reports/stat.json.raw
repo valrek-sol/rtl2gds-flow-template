@@ -1,0 +1,57 @@
+{
+   "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)",
+   "invocation": "stat -json -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz -liberty /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz ",
+   "modules": {
+      "\\eight_bit_counter": {
+         "num_wires":         17,
+         "num_wire_bits":     24,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "area":              558.835200,
+         "sequential_area":    391.910400,
+         "num_cells_by_type": {
+            "sg13cmos5l_and4_2": 1,
+            "sg13cmos5l_dfrbpq_1": 8,
+            "sg13cmos5l_inv_1": 1,
+            "sg13cmos5l_nand2_1": 2,
+            "sg13cmos5l_nand3_1": 2,
+            "sg13cmos5l_nand4_1": 1,
+            "sg13cmos5l_xnor2_1": 5,
+            "sg13cmos5l_xor2_1": 2
+         }
+      }
+   },
+      "design": {
+         "num_wires":         17,
+         "num_wire_bits":     24,
+         "num_pub_wires":     3,
+         "num_pub_wire_bits": 10,
+         "num_ports":         3,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         22,
+         "num_submodules":       0,
+         "area":              558.835200,
+         "sequential_area":    391.910400,
+         "num_cells_by_type": {
+            "sg13cmos5l_and4_2": 1,
+            "sg13cmos5l_dfrbpq_1": 8,
+            "sg13cmos5l_inv_1": 1,
+            "sg13cmos5l_nand2_1": 2,
+            "sg13cmos5l_nand3_1": 2,
+            "sg13cmos5l_nand4_1": 1,
+            "sg13cmos5l_xnor2_1": 5,
+            "sg13cmos5l_xor2_1": 2
+         }
+      }
+}
+

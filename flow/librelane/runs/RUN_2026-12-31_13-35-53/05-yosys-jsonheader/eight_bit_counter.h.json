@@ -1,0 +1,108 @@
+{
+  "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)",
+  "modules": {
+    "eight_bit_counter": {
+      "attributes": {
+        "hdlname": "eight_bit_counter",
+        "top": "00000000000000000000000000000001",
+        "src": "/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2.1-19.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst_n": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "led": {
+          "direction": "output",
+          "bits": [ 4, 5, 6, 7, 8, 9, 10, 11 ]
+        }
+      },
+      "cells": {
+        "$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14$add$3": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000001000",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000001000",
+            "Y_WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14.24-14.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 5, 6, 7, 8, 9, 10, 11 ],
+            "B": [ "1", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 12, 13, 14, 15, 16, 17, 18, 19 ]
+          }
+        },
+        "$procdff$8": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:10.5-15.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 12, 13, 14, 15, 16, 17, 18, 19 ],
+            "Q": [ 4, 5, 6, 7, 8, 9, 10, 11 ]
+          }
+        }
+      },
+      "netnames": {
+        "$/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14$add$3_Y": {
+          "hide_name": 1,
+          "bits": [ 12, 13, 14, 15, 16, 17, 18, 19 ],
+          "attributes": {
+            "src": "/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:14.24-14.38"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:3.18-3.21"
+          }
+        },
+        "led": {
+          "hide_name": 0,
+          "bits": [ 4, 5, 6, 7, 8, 9, 10, 11 ],
+          "attributes": {
+            "src": "/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:5.24-5.27"
+          }
+        },
+        "rst_n": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:4.18-4.23"
+          }
+        }
+      }
+    }
+  }
+}

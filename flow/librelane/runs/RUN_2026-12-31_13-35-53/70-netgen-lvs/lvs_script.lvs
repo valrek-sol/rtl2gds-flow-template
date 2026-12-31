@@ -1,0 +1,9 @@
+set circuit1 [readnet spice /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/68-magic-spiceextraction/eight_bit_counter.spice]
+set circuit2 [readnet verilog /dev/null]
+puts "Reading SPICE netlist file '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/spice/sg13cmos5l_stdcell.spice'..."
+readnet spice /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/spice/sg13cmos5l_stdcell.spice $circuit2
+puts "Reading SPICE netlist file '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/spice/sg13cmos5l_io.spice'..."
+readnet spice /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/spice/sg13cmos5l_io.spice $circuit2
+puts "Reading Verilog netlist file '/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/52-openroad-fillinsertion/eight_bit_counter.pnl.v'..."
+readnet verilog /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/52-openroad-fillinsertion/eight_bit_counter.pnl.v $circuit2
+lvs "$circuit1 eight_bit_counter" "$circuit2 eight_bit_counter" /usr/local/lib/python3.12/dist-packages/librelane/scripts/netgen/setup.tcl /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/70-netgen-lvs/reports/lvs.netgen.rpt -blackbox -json

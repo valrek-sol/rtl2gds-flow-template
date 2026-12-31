@@ -1,0 +1,315 @@
+[
+  {
+   "pins": [
+      [
+        "VDD",
+        "VSS"
+      ], [
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ], [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ], [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "VDD",
+        "VSS"
+      ], [
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Q",
+        "CLK",
+        "D",
+        "RESET_B",
+        "VDD",
+        "VSS"
+      ], [
+        "Q",
+        "CLK",
+        "D",
+        "RESET_B",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "VDD",
+        "VSS"
+      ], [
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Y",
+        "A",
+        "B",
+        "VDD",
+        "VSS"
+      ], [
+        "Y",
+        "A",
+        "B",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "VDD",
+        "VSS"
+      ], [
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Y",
+        "A",
+        "B",
+        "VDD",
+        "VSS"
+      ], [
+        "Y",
+        "A",
+        "B",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "X",
+        "A",
+        "B",
+        "VDD",
+        "VSS"
+      ], [
+        "X",
+        "A",
+        "B",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ], [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "X",
+        "A",
+        "B",
+        "C",
+        "D",
+        "VDD",
+        "VSS"
+      ], [
+        "X",
+        "A",
+        "B",
+        "C",
+        "D",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Y",
+        "A",
+        "B",
+        "C",
+        "VDD",
+        "VSS"
+      ], [
+        "Y",
+        "A",
+        "B",
+        "C",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Y",
+        "A",
+        "B",
+        "C",
+        "D",
+        "VDD",
+        "VSS"
+      ], [
+        "Y",
+        "A",
+        "B",
+        "C",
+        "D",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Y",
+        "A",
+        "VDD",
+        "VSS"
+      ], [
+        "Y",
+        "A",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "eight_bit_counter",
+      "eight_bit_counter"
+   ],
+   "devices": [
+       [
+         ["sg13cmos5l_decap_8", 1],
+         ["sg13cmos5l_buf_1", 9],
+         ["sg13cmos5l_dlygate4sd3_1", 13],
+         ["sg13cmos5l_decap_4", 1],
+         ["sg13cmos5l_dfrbpq_1", 8],
+         ["sg13cmos5l_fill_2", 1],
+         ["sg13cmos5l_xnor2_1", 5],
+         ["sg13cmos5l_fill_1", 1],
+         ["sg13cmos5l_nand2_1", 2],
+         ["sg13cmos5l_xor2_1", 2],
+         ["sg13cmos5l_buf_16", 3],
+         ["sg13cmos5l_and4_2", 1],
+         ["sg13cmos5l_nand3_1", 2],
+         ["sg13cmos5l_nand4_1", 1],
+         ["sg13cmos5l_inv_1", 1 ]
+       ], [
+         ["sg13cmos5l_decap_8", 1 ],
+         ["sg13cmos5l_buf_1", 9 ],
+         ["sg13cmos5l_dlygate4sd3_1", 13 ],
+         ["sg13cmos5l_decap_4", 1 ],
+         ["sg13cmos5l_dfrbpq_1", 8 ],
+         ["sg13cmos5l_fill_2", 1 ],
+         ["sg13cmos5l_xnor2_1", 5 ],
+         ["sg13cmos5l_fill_1", 1 ],
+         ["sg13cmos5l_nand2_1", 2 ],
+         ["sg13cmos5l_xor2_1", 2 ],
+         ["sg13cmos5l_buf_16", 3 ],
+         ["sg13cmos5l_and4_2", 1 ],
+         ["sg13cmos5l_nand3_1", 2 ],
+         ["sg13cmos5l_nand4_1", 1 ],
+         ["sg13cmos5l_inv_1", 1 ]
+       ]
+   ],
+   "nets": [
+    51,
+    51
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "clk",
+        "rst_n",
+        "led[4]",
+        "led[1]",
+        "led[0]",
+        "led[5]",
+        "led[2]",
+        "led[6]",
+        "led[3]",
+        "led[7]",
+        "VDD",
+        "VSS"
+      ], [
+        "clk",
+        "rst_n",
+        "led[4]",
+        "led[1]",
+        "led[0]",
+        "led[5]",
+        "led[2]",
+        "led[6]",
+        "led[3]",
+        "led[7]",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  }
+]

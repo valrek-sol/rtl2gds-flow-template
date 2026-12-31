@@ -1,0 +1,93 @@
++ define_corners nom_typ_1p50V_25C
+Reading timing models for corner nom_typ_1p50V_25C…
+Reading timing library for the 'nom_typ_1p50V_25C' corner at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz'…
++ read_liberty -corner nom_typ_1p50V_25C /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p50V_25C.lib.gz
+Reading timing library for the 'nom_typ_1p50V_25C' corner at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz'…
++ read_liberty -corner nom_typ_1p50V_25C /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib.gz
+Reading technology LEF file at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_tech.lef'…
++ read_lef /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_tech.lef
+[INFO ODB-0227] LEF file: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_tech.lef, created 15 layers, 52 vias
+Reading cell LEF file at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_stdcell.lef'…
++ read_lef /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_stdcell.lef
+[INFO ODB-0227] LEF file: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lef/sg13cmos5l_stdcell.lef, created 84 library cells
+Reading gpio pad LEF file at '/foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/sg13cmos5l_io.lef'…
++ read_lef /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/sg13cmos5l_io.lef
+[INFO ODB-0227] LEF file: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_io/lef/sg13cmos5l_io.lef, created 34 library cells
+[INFO ODB-0127] Reading DEF file: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/13-openroad-floorplan/eight_bit_counter.def
+[INFO ODB-0128] Design: eight_bit_counter
+[INFO ODB-0130]     Created 10 pins.
+[INFO ODB-0131]     Created 22 components and 123 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 44 connections.
+[INFO ODB-0133]     Created 24 nets and 79 connections.
+[INFO ODB-0134] Finished DEF file: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/13-openroad-floorplan/eight_bit_counter.def
+%OL_CREATE_REPORT tlef_values.rpt
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1uA
+ power 1pW
+ distance 1um
+== Technology LEF Values ==
+=== Routing Layers ===
+Name                Direction           Res/Unit Distance   Cap/Unit Distance   
+Metal1              HORIZONTAL          8.437500e-04        6.878400e-05        
+Metal2              VERTICAL            5.150000e-04        9.302000e-05        
+Metal3              HORIZONTAL          5.150000e-04        9.200000e-05        
+Metal4              VERTICAL            5.150000e-04        9.178800e-05        
+=== Vias ===
+Name                Cut Resistance      
+Cont                2.200000e-02        
+Via1                2.000000e-02        
+Via2                2.000000e-02        
+Via3                2.000000e-02        
+%OL_END_REPORT
+%OL_CREATE_REPORT layer_values_after.rpt
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1uA
+ power 1pW
+ distance 1um
+== Layer Values (After Set RC) ==
+=== Routing Layers ===
+Name                Direction           Res/Unit Distance   Cap/Unit Distance   
+Metal1              HORIZONTAL          8.437500e-04        6.878400e-05        
+Metal2              VERTICAL            5.150000e-04        9.302000e-05        
+Metal3              HORIZONTAL          5.150000e-04        9.200000e-05        
+Metal4              VERTICAL            5.150000e-04        9.178800e-05        
+=== Vias ===
+Name                Cut Resistance      
+Cont                2.200000e-02        
+Via1                2.000000e-02        
+Via2                2.000000e-02        
+Via3                2.000000e-02        
+%OL_END_REPORT
+%OL_CREATE_REPORT resizer_values_after.rpt
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1uA
+ power 1pW
+ distance 1um
+== Resizer RC Values (After Set RC) ==
+=== Corner nom_typ_1p50V_25C ===
+==== Estimation RC Values ====
+Name                Direction           Res/Unit Distance   Cap/Unit Distance   
+Signal              Avg                 3.894512e-04        9.691440e-05        
+Clock               Avg                 3.894512e-04        9.691440e-05        
+==== Rt. Layer RC Values ====
+Name                Direction           Res/Unit Distance   Cap/Unit Distance   
+Metal1              HORIZONTAL          0.000000e+00        0.000000e+00        
+Metal2              VERTICAL            0.000000e+00        0.000000e+00        
+Metal3              HORIZONTAL          0.000000e+00        0.000000e+00        
+Metal4              VERTICAL            0.000000e+00        0.000000e+00        
+==== Via R Values ====
+Name                Res/Unit Distance   
+Cont                0.000000e+00        
+Via1                0.000000e+00        
+Via2                0.000000e+00        
+Via3                0.000000e+00        
+%OL_END_REPORT

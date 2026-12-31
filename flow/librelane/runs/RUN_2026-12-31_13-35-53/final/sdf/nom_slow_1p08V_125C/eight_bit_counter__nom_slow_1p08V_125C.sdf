@@ -1,0 +1,705 @@
+(DELAYFILE
+ (SDFVERSION "3.0")
+ (DESIGN "eight_bit_counter")
+ (DATE "Thu Dec 31 13:36:05 2026")
+ (VENDOR "Parallax")
+ (PROGRAM "STA")
+ (VERSION "3.1.0")
+ (DIVIDER .)
+ (VOLTAGE 1.080::1.080)
+ (PROCESS "1.000::1.000")
+ (TEMPERATURE 125.000::125.000)
+ (TIMESCALE 1ns)
+ (CELL
+  (CELLTYPE "eight_bit_counter")
+  (INSTANCE)
+  (DELAY
+   (ABSOLUTE
+    (INTERCONNECT clk clkbuf_0_clk.A (0.034:0.035:0.037) (0.029:0.031:0.032))
+    (INTERCONNECT rst_n input1.A (0.003:0.004:0.004) (0.003:0.003:0.003))
+    (INTERCONNECT _14_.Y _28_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _15_.X _29_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _16_.Y _17_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _17_.Y hold15.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _18_.Y _19_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _19_.Y hold13.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _20_.Y _21_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _21_.Y hold19.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _22_.Y _23_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _23_.Y hold11.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _24_.X _16_.C (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT _24_.X _18_.D (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT _24_.X _25_.B (0.001:0.002:0.002) (0.001:0.001:0.002))
+    (INTERCONNECT _24_.X _26_.B (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT _25_.X _32_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _26_.Y _27_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _27_.Y hold17.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _28_.Q _20_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _28_.Q _22_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _28_.Q hold20.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _28_.Q output2.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _29_.Q _20_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _29_.Q _22_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _29_.Q hold21.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _29_.Q output3.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _30_.Q _22_.C (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _30_.Q hold18.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _30_.Q output4.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _31_.Q hold10.A (0.000:0.001:0.001) (0.000:0.001:0.001))
+    (INTERCONNECT _31_.Q output5.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _32_.Q _16_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _32_.Q _18_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _32_.Q _26_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _32_.Q hold22.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _32_.Q output6.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _33_.Q _16_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _33_.Q _18_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _33_.Q hold16.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _33_.Q output7.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _34_.Q _18_.C (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _34_.Q hold14.A (0.000:0.001:0.001) (0.000:0.001:0.001))
+    (INTERCONNECT _34_.Q output8.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _35_.Q hold12.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT _35_.Q output9.A (0.000:0.001:0.001) (0.000:0.001:0.001))
+    (INTERCONNECT clkbuf_0_clk.X clkbuf_1_0__f_clk.A (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT clkbuf_0_clk.X clkbuf_1_1__f_clk.A (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT clkbuf_1_0__f_clk.X _28_.CLK (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT clkbuf_1_0__f_clk.X _29_.CLK (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT clkbuf_1_0__f_clk.X _30_.CLK (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT clkbuf_1_0__f_clk.X _31_.CLK (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT clkbuf_1_1__f_clk.X _32_.CLK (0.001:0.001:0.001) (0.000:0.001:0.001))
+    (INTERCONNECT clkbuf_1_1__f_clk.X _33_.CLK (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT clkbuf_1_1__f_clk.X _34_.CLK (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT clkbuf_1_1__f_clk.X _35_.CLK (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold10.X _23_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold10.X _24_.D (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold11.X _31_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT hold12.X _19_.A (0.000:0.000:0.001) (0.000:0.000:0.001))
+    (INTERCONNECT hold13.X _35_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT hold14.X _17_.A (0.000:0.001:0.001) (0.000:0.000:0.001))
+    (INTERCONNECT hold15.X _34_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT hold16.X _27_.A (0.000:0.001:0.001) (0.000:0.001:0.001))
+    (INTERCONNECT hold17.X _33_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT hold18.X _21_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold18.X _24_.C (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold19.X _30_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT hold20.X _14_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold20.X _15_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold20.X _24_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold21.X _15_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold21.X _24_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT hold22.X _25_.A (0.000:0.000:0.001) (0.000:0.000:0.001))
+    (INTERCONNECT input1.X _28_.RESET_B (0.009:0.010:0.010) (0.009:0.009:0.010))
+    (INTERCONNECT input1.X _29_.RESET_B (0.009:0.009:0.010) (0.009:0.009:0.010))
+    (INTERCONNECT input1.X _30_.RESET_B (0.009:0.009:0.010) (0.009:0.009:0.009))
+    (INTERCONNECT input1.X _31_.RESET_B (0.008:0.009:0.010) (0.009:0.009:0.009))
+    (INTERCONNECT input1.X _32_.RESET_B (0.007:0.008:0.008) (0.008:0.008:0.008))
+    (INTERCONNECT input1.X _33_.RESET_B (0.006:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT input1.X _34_.RESET_B (0.005:0.006:0.006) (0.005:0.006:0.006))
+    (INTERCONNECT input1.X _35_.RESET_B (0.004:0.005:0.005) (0.004:0.005:0.005))
+    (INTERCONNECT output2.X led[0] (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output3.X led[1] (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output4.X led[2] (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output5.X led[3] (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output6.X led[4] (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output7.X led[5] (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output8.X led[6] (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT output9.X led[7] (0.000:0.000:0.000) (0.000:0.000:0.000))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_inv_1")
+  (INSTANCE _14_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.064:0.066:0.069) (0.065:0.068:0.071))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_xor2_1")
+  (INSTANCE _15_)
+  (DELAY
+   (ABSOLUTE
+    (COND (B == 1'b1)
+     (IOPATH A X (0.142:0.146:0.150) (0.123:0.127:0.131)))
+    (IOPATH A X (0.142:0.146:0.150) (0.123:0.127:0.131))
+    (COND (B == 1'b0)
+     (IOPATH A X (0.178:0.182:0.187) (0.182:0.186:0.190)))
+    (COND (A == 1'b1)
+     (IOPATH B X (0.125:0.128:0.130) (0.111:0.114:0.118)))
+    (IOPATH B X (0.125:0.128:0.130) (0.111:0.114:0.118))
+    (COND (A == 1'b0)
+     (IOPATH B X (0.171:0.174:0.177) (0.170:0.173:0.175)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_nand3_1")
+  (INSTANCE _16_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.090:0.096:0.102) (0.153:0.162:0.170))
+    (IOPATH B Y (0.090:0.095:0.100) (0.161:0.169:0.177))
+    (IOPATH C Y (0.095:0.100:0.105) (0.177:0.185:0.193))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_xnor2_1")
+  (INSTANCE _17_)
+  (DELAY
+   (ABSOLUTE
+    (COND (B == 1'b0)
+     (IOPATH A Y (0.118:0.120:0.122) (0.109:0.112:0.114)))
+    (IOPATH A Y (0.118:0.120:0.122) (0.109:0.112:0.114))
+    (COND (B == 1'b1)
+     (IOPATH A Y (0.146:0.148:0.151) (0.145:0.148:0.150)))
+    (COND (A == 1'b0)
+     (IOPATH B Y (0.124:0.129:0.134) (0.095:0.098:0.101)))
+    (IOPATH B Y (0.124:0.129:0.134) (0.095:0.098:0.101))
+    (COND (A == 1'b1)
+     (IOPATH B Y (0.136:0.139:0.143) (0.165:0.170:0.175)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_nand4_1")
+  (INSTANCE _18_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.087:0.093:0.099) (0.172:0.182:0.192))
+    (IOPATH B Y (0.087:0.092:0.097) (0.188:0.197:0.207))
+    (IOPATH C Y (0.086:0.090:0.095) (0.195:0.204:0.213))
+    (IOPATH D Y (0.095:0.100:0.105) (0.217:0.226:0.236))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_xnor2_1")
+  (INSTANCE _19_)
+  (DELAY
+   (ABSOLUTE
+    (COND (B == 1'b0)
+     (IOPATH A Y (0.115:0.117:0.119) (0.107:0.109:0.112)))
+    (IOPATH A Y (0.115:0.117:0.119) (0.107:0.109:0.112))
+    (COND (B == 1'b1)
+     (IOPATH A Y (0.144:0.146:0.149) (0.143:0.145:0.147)))
+    (COND (A == 1'b0)
+     (IOPATH B Y (0.130:0.135:0.141) (0.091:0.095:0.099)))
+    (IOPATH B Y (0.130:0.135:0.141) (0.091:0.095:0.099))
+    (COND (A == 1'b1)
+     (IOPATH B Y (0.132:0.137:0.141) (0.172:0.178:0.184)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_nand2_1")
+  (INSTANCE _20_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.080:0.086:0.091) (0.110:0.116:0.122))
+    (IOPATH B Y (0.087:0.092:0.097) (0.118:0.125:0.131))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_xnor2_1")
+  (INSTANCE _21_)
+  (DELAY
+   (ABSOLUTE
+    (COND (B == 1'b0)
+     (IOPATH A Y (0.123:0.126:0.128) (0.118:0.120:0.123)))
+    (IOPATH A Y (0.123:0.126:0.128) (0.118:0.120:0.123))
+    (COND (B == 1'b1)
+     (IOPATH A Y (0.155:0.158:0.161) (0.154:0.156:0.159)))
+    (COND (A == 1'b0)
+     (IOPATH B Y (0.104:0.109:0.113) (0.089:0.092:0.095)))
+    (IOPATH B Y (0.104:0.109:0.113) (0.089:0.092:0.095))
+    (COND (A == 1'b1)
+     (IOPATH B Y (0.130:0.133:0.136) (0.144:0.148:0.153)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_nand3_1")
+  (INSTANCE _22_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.084:0.089:0.094) (0.141:0.149:0.157))
+    (IOPATH B Y (0.090:0.095:0.100) (0.156:0.164:0.172))
+    (IOPATH C Y (0.082:0.086:0.090) (0.149:0.156:0.164))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_xnor2_1")
+  (INSTANCE _23_)
+  (DELAY
+   (ABSOLUTE
+    (COND (B == 1'b0)
+     (IOPATH A Y (0.116:0.118:0.121) (0.110:0.113:0.116)))
+    (IOPATH A Y (0.116:0.118:0.121) (0.110:0.113:0.116))
+    (COND (B == 1'b1)
+     (IOPATH A Y (0.148:0.151:0.155) (0.146:0.148:0.151)))
+    (COND (A == 1'b0)
+     (IOPATH B Y (0.112:0.117:0.122) (0.087:0.090:0.093)))
+    (IOPATH B Y (0.112:0.117:0.122) (0.087:0.090:0.093))
+    (COND (A == 1'b1)
+     (IOPATH B Y (0.129:0.132:0.136) (0.155:0.160:0.165)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_and4_2")
+  (INSTANCE _24_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.342:0.350:0.359) (0.214:0.221:0.228))
+    (IOPATH B X (0.360:0.368:0.376) (0.220:0.224:0.229))
+    (IOPATH C X (0.363:0.371:0.379) (0.215:0.221:0.226))
+    (IOPATH D X (0.365:0.374:0.382) (0.215:0.220:0.225))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_xor2_1")
+  (INSTANCE _25_)
+  (DELAY
+   (ABSOLUTE
+    (COND (B == 1'b1)
+     (IOPATH A X (0.119:0.123:0.126) (0.099:0.102:0.105)))
+    (IOPATH A X (0.119:0.123:0.126) (0.099:0.102:0.105))
+    (COND (B == 1'b0)
+     (IOPATH A X (0.148:0.151:0.155) (0.161:0.164:0.166)))
+    (COND (A == 1'b1)
+     (IOPATH B X (0.110:0.112:0.115) (0.109:0.112:0.116)))
+    (IOPATH B X (0.110:0.112:0.115) (0.109:0.112:0.116))
+    (COND (A == 1'b0)
+     (IOPATH B X (0.169:0.172:0.175) (0.154:0.157:0.159)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_nand2_1")
+  (INSTANCE _26_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.079:0.084:0.090) (0.108:0.114:0.120))
+    (IOPATH B Y (0.080:0.085:0.090) (0.119:0.125:0.131))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_xnor2_1")
+  (INSTANCE _27_)
+  (DELAY
+   (ABSOLUTE
+    (COND (B == 1'b0)
+     (IOPATH A Y (0.116:0.118:0.120) (0.107:0.110:0.112)))
+    (IOPATH A Y (0.116:0.118:0.120) (0.107:0.110:0.112))
+    (COND (B == 1'b1)
+     (IOPATH A Y (0.144:0.147:0.150) (0.144:0.146:0.148)))
+    (COND (A == 1'b0)
+     (IOPATH B Y (0.104:0.109:0.113) (0.089:0.091:0.094)))
+    (IOPATH B Y (0.104:0.109:0.113) (0.089:0.091:0.094))
+    (COND (A == 1'b1)
+     (IOPATH B Y (0.130:0.132:0.135) (0.143:0.148:0.152)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _28_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.312:0.316:0.319) (0.302:0.306:0.310))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.307:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.199:0.200:0.201))
+    (SETUP (negedge D) (posedge CLK) (0.185:0.186:0.187))
+    (HOLD (posedge D) (posedge CLK) (-0.105:-0.106:-0.107))
+    (HOLD (negedge D) (posedge CLK) (-0.055:-0.056:-0.057))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.227))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.706))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _29_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.309:0.313:0.317) (0.300:0.303:0.306))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.307:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.206:0.210:0.214))
+    (SETUP (negedge D) (posedge CLK) (0.185:0.193:0.201))
+    (HOLD (posedge D) (posedge CLK) (-0.112:-0.115:-0.119))
+    (HOLD (negedge D) (posedge CLK) (-0.055:-0.062:-0.069))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.227))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.706))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _30_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.283:0.286:0.289) (0.278:0.280:0.281))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.307:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.202:0.202:0.202))
+    (SETUP (negedge D) (posedge CLK) (0.191:0.191:0.192))
+    (HOLD (posedge D) (posedge CLK) (-0.108:-0.108:-0.108))
+    (HOLD (negedge D) (posedge CLK) (-0.060:-0.061:-0.061))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.227))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.706))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _31_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.267:0.269:0.270) (0.264:0.265:0.266))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.307:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.201:0.202:0.202))
+    (SETUP (negedge D) (posedge CLK) (0.191:0.191:0.192))
+    (HOLD (posedge D) (posedge CLK) (-0.107:-0.108:-0.108))
+    (HOLD (negedge D) (posedge CLK) (-0.060:-0.060:-0.061))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.227))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.706))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _32_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.317:0.321:0.326) (0.305:0.311:0.316))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.306:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.205:0.208:0.211))
+    (SETUP (negedge D) (posedge CLK) (0.185:0.192:0.200))
+    (HOLD (posedge D) (posedge CLK) (-0.111:-0.114:-0.116))
+    (HOLD (negedge D) (posedge CLK) (-0.054:-0.062:-0.069))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.228))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.706))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _33_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.299:0.303:0.307) (0.291:0.294:0.297))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.306:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.202:0.202:0.202))
+    (SETUP (negedge D) (posedge CLK) (0.191:0.191:0.192))
+    (HOLD (posedge D) (posedge CLK) (-0.108:-0.108:-0.108))
+    (HOLD (negedge D) (posedge CLK) (-0.060:-0.061:-0.061))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.228))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.705))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _34_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.288:0.291:0.293) (0.282:0.284:0.286))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.306:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.202:0.202:0.203))
+    (SETUP (negedge D) (posedge CLK) (0.191:0.192:0.192))
+    (HOLD (posedge D) (posedge CLK) (-0.108:-0.108:-0.109))
+    (HOLD (negedge D) (posedge CLK) (-0.061:-0.061:-0.061))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.228))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.705))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dfrbpq_1")
+  (INSTANCE _35_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH CLK Q (0.277:0.278:0.279) (0.272:0.273:0.274))
+    (IOPATH RESET_B Q () (0.000:0.000:0.000))
+   )
+  )
+  (TIMINGCHECK
+    (REMOVAL (posedge RESET_B) (posedge CLK) (-0.297:-0.306:-0.316))
+    (RECOVERY (posedge RESET_B) (posedge CLK) (0.335:0.345:0.355))
+    (SETUP (posedge D) (posedge CLK) (0.203:0.203:0.204))
+    (SETUP (negedge D) (posedge CLK) (0.192:0.193:0.193))
+    (HOLD (posedge D) (posedge CLK) (-0.109:-0.109:-0.110))
+    (HOLD (negedge D) (posedge CLK) (-0.061:-0.062:-0.062))
+    (WIDTH (posedge CLK) (0.159:0.160:0.160))
+    (WIDTH (negedge CLK) (0.227:0.227:0.228))
+    (WIDTH (negedge RESET_B) (0.637:0.671:0.705))
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_16")
+  (INSTANCE clkbuf_0_clk)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.118:0.120:0.121) (0.119:0.120:0.122))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_16")
+  (INSTANCE clkbuf_1_0__f_clk)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.097:0.098:0.098) (0.105:0.105:0.106))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_16")
+  (INSTANCE clkbuf_1_1__f_clk)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.097:0.098:0.098) (0.105:0.106:0.106))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold10)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.597:0.604:0.610) (0.622:0.628:0.633))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold11)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.553:0.567:0.582) (0.587:0.592:0.596))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold12)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.590:0.596:0.601) (0.614:0.619:0.624))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold13)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.559:0.576:0.594) (0.594:0.598:0.602))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold14)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.600:0.607:0.614) (0.622:0.627:0.633))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold15)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.557:0.574:0.590) (0.593:0.597:0.601))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold16)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.608:0.616:0.624) (0.628:0.634:0.640))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold17)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.555:0.569:0.582) (0.591:0.595:0.599))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold18)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.620:0.628:0.636) (0.643:0.649:0.655))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold19)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.555:0.568:0.581) (0.590:0.594:0.599))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold20)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.671:0.680:0.689) (0.688:0.699:0.709))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold21)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.660:0.668:0.675) (0.679:0.685:0.691))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_dlygate4sd3_1")
+  (INSTANCE hold22)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.619:0.626:0.633) (0.636:0.644:0.653))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE input1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.322:0.339:0.357) (0.295:0.302:0.309))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.150:0.152:0.154) (0.140:0.142:0.144))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output3)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.148:0.150:0.152) (0.138:0.140:0.142))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output4)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.132:0.134:0.136) (0.125:0.126:0.127))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output5)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.121:0.122:0.123) (0.117:0.117:0.118))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output6)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.153:0.156:0.158) (0.143:0.145:0.148))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output7)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.143:0.145:0.148) (0.133:0.135:0.137))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output8)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.135:0.137:0.139) (0.127:0.128:0.129))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sg13cmos5l_buf_1")
+  (INSTANCE output9)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.127:0.128:0.129) (0.121:0.122:0.122))
+   )
+  )
+ )
+)

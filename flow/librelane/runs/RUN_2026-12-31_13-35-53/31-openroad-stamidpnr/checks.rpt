@@ -1,0 +1,102 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_typ_1p50V_25C Corner ===================================
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _28_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     8    0.067607    0.059200    0.042155    4.042155 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.059362    0.000000    4.042155 ^ _28_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.042155   data arrival time
+
+                                 20.000000   20.000000   clock clk (rise edge)
+                                  0.000000   20.000000   clock source latency
+     8    0.040054    0.039220    0.022309   20.022310 ^ clk (in)
+                                                         clk (net)
+                      0.039258    0.000000   20.022310 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+                                 -0.250000   19.772310   clock uncertainty
+                                  0.000000   19.772310   clock reconvergence pessimism
+                                 -0.079716   19.692595   library recovery time
+                                             19.692595   data required time
+---------------------------------------------------------------------------------------------
+                                             19.692595   data required time
+                                             -4.042155   data arrival time
+---------------------------------------------------------------------------------------------
+                                             15.650439   slack (MET)
+
+
+Startpoint: _28_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     8    0.045229    0.042928    0.027798    0.027798 ^ clk (in)
+                                                         clk (net)
+                      0.042972    0.000000    0.027798 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+     6    0.034006    0.103997    0.190354    0.218152 ^ _28_/Q (sg13cmos5l_dfrbpq_1)
+                                                         led[0] (net)
+                      0.103997    0.000297    0.218450 ^ led[0] (out)
+                                              0.218450   data arrival time
+
+                                 20.000000   20.000000   clock clk (rise edge)
+                                  0.000000   20.000000   clock network delay (propagated)
+                                 -0.250000   19.750002   clock uncertainty
+                                  0.000000   19.750002   clock reconvergence pessimism
+                                 -4.000000   15.750001   output external delay
+                                             15.750001   data required time
+---------------------------------------------------------------------------------------------
+                                             15.750001   data required time
+                                             -0.218450   data arrival time
+---------------------------------------------------------------------------------------------
+                                             15.531551   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_typ_1p50V_25C Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_typ_1p50V_25C Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+Writing metric design__max_slew_violation__count__corner:nom_typ_1p50V_25C: 0
+max fanout violation count 0
+Writing metric design__max_fanout_violation__count__corner:nom_typ_1p50V_25C: 0
+max cap violation count 0
+Writing metric design__max_cap_violation__count__corner:nom_typ_1p50V_25C: 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

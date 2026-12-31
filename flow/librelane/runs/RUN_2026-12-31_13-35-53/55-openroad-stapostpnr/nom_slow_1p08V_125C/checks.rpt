@@ -1,0 +1,117 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _28_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     1    0.002906    0.032652    0.003987    4.003986 ^ rst_n (in)
+                                                         rst_n (net)
+                      0.032652    0.000000    4.003986 ^ input1/A (sg13cmos5l_buf_1)
+     8    0.064311    0.409779    0.374504    4.378491 ^ input1/X (sg13cmos5l_buf_1)
+                                                         net1 (net)
+                      0.410147    0.010696    4.389187 ^ _28_/RESET_B (sg13cmos5l_dfrbpq_1)
+                                              4.389187   data arrival time
+
+                                 20.000000   20.000000   clock clk (rise edge)
+                                  0.000000   20.000000   clock source latency
+     1    0.025638    0.063483    0.032145   20.032145 ^ clk (in)
+                                                         clk (net)
+                      0.063637    0.000000   20.032145 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.033139    0.035414    0.112097   20.144243 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.035447    0.002000   20.146242 ^ clkbuf_1_0__f_clk/A (sg13cmos5l_buf_16)
+     4    0.015211    0.028143    0.092035   20.238277 ^ clkbuf_1_0__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_0__leaf_clk (net)
+                      0.028147    0.000885   20.239162 ^ _28_/CLK (sg13cmos5l_dfrbpq_1)
+                                 -0.100000   20.139162   clock uncertainty
+                                  0.000000   20.139162   clock reconvergence pessimism
+                                 -0.355231   19.783932   library recovery time
+                                             19.783932   data required time
+---------------------------------------------------------------------------------------------
+                                             19.783932   data required time
+                                             -4.389187   data arrival time
+---------------------------------------------------------------------------------------------
+                                             15.394744   slack (MET)
+
+
+Startpoint: _32_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: led[4] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.027961    0.066790    0.038724    0.038724 ^ clk (in)
+                                                         clk (net)
+                      0.066966    0.000000    0.038724 ^ clkbuf_0_clk/A (sg13cmos5l_buf_16)
+     2    0.037786    0.037109    0.127245    0.165970 ^ clkbuf_0_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_0_clk (net)
+                      0.037150    0.002484    0.168454 ^ clkbuf_1_1__f_clk/A (sg13cmos5l_buf_16)
+     4    0.017125    0.028890    0.103356    0.271810 ^ clkbuf_1_1__f_clk/X (sg13cmos5l_buf_16)
+                                                         clknet_1_1__leaf_clk (net)
+                      0.028893    0.000618    0.272428 ^ _32_/CLK (sg13cmos5l_dfrbpq_1)
+     5    0.018263    0.126809    0.342147    0.614575 ^ _32_/Q (sg13cmos5l_dfrbpq_1)
+                                                         net6 (net)
+                      0.126811    0.000809    0.615383 ^ output6/A (sg13cmos5l_buf_1)
+     1    0.007798    0.065331    0.165720    0.781103 ^ output6/X (sg13cmos5l_buf_1)
+                                                         led[4] (net)
+                      0.065331    0.000222    0.781325 ^ led[4] (out)
+                                              0.781325   data arrival time
+
+                                 20.000000   20.000000   clock clk (rise edge)
+                                  0.000000   20.000000   clock network delay (propagated)
+                                 -0.100000   19.900000   clock uncertainty
+                                  0.000000   19.900000   clock reconvergence pessimism
+                                 -4.000000   15.900000   output external delay
+                                             15.900000   data required time
+---------------------------------------------------------------------------------------------
+                                             15.900000   data required time
+                                             -0.781325   data arrival time
+---------------------------------------------------------------------------------------------
+                                             15.118674   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

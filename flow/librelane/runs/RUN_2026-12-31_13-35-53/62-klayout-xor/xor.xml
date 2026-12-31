@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description/>
+ <original-file/>
+ <generator/>
+ <top-cell/>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>1/0</name>
+   <description>XOR data for layer 1/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10/0</name>
+   <description>XOR data for layer 10/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10/2</name>
+   <description>XOR data for layer 10/2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10/25</name>
+   <description>XOR data for layer 10/25</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>14/0</name>
+   <description>XOR data for layer 14/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>189/4</name>
+   <description>XOR data for layer 189/4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>19/0</name>
+   <description>XOR data for layer 19/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>29/0</name>
+   <description>XOR data for layer 29/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>30/0</name>
+   <description>XOR data for layer 30/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>30/2</name>
+   <description>XOR data for layer 30/2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>30/25</name>
+   <description>XOR data for layer 30/25</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>31/0</name>
+   <description>XOR data for layer 31/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>49/0</name>
+   <description>XOR data for layer 49/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>5/0</name>
+   <description>XOR data for layer 5/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>50/0</name>
+   <description>XOR data for layer 50/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>50/2</name>
+   <description>XOR data for layer 50/2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>50/25</name>
+   <description>XOR data for layer 50/25</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>6/0</name>
+   <description>XOR data for layer 6/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8/0</name>
+   <description>XOR data for layer 8/0</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8/2</name>
+   <description>XOR data for layer 8/2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8/25</name>
+   <description>XOR data for layer 8/25</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>eight_bit_counter</name>
+   <variant/>
+   <layout-name/>
+   <references>
+   </references>
+  </cell>
+ </cells>
+ <items>
+ </items>
+</report-database>

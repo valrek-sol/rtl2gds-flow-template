@@ -1,0 +1,713 @@
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module sg13cmos5l_a21o_1(X, A1, A2, B1, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/TIMESCALEMOD?v=5.054
+                       ... Use "/* verilator lint_off TIMESCALEMOD */" and lint_on around source to disable this message.
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:18:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   18 | module sg13cmos5l_a21o_2(X, A1, A2, B1, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:33:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   33 | module sg13cmos5l_a21oi_1(Y, A1, A2, B1, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:48:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   48 | module sg13cmos5l_a21oi_2(Y, A1, A2, B1, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:63:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   63 | module sg13cmos5l_a221oi_1(Y, A1, A2, B1, B2, C1, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:82:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   82 | module sg13cmos5l_a22oi_1(Y, A1, A2, B1, B2, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:99:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   99 | module sg13cmos5l_and2_1(X, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:112:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  112 | module sg13cmos5l_and2_2(X, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:125:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  125 | module sg13cmos5l_and3_1(X, A, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:140:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  140 | module sg13cmos5l_and3_2(X, A, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:155:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  155 | module sg13cmos5l_and4_1(X, A, B, C, D, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:172:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  172 | module sg13cmos5l_and4_2(X, A, B, C, D, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:189:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  189 | module sg13cmos5l_antennanp(A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:198:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  198 | module sg13cmos5l_buf_1(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:209:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  209 | module sg13cmos5l_buf_16(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:220:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  220 | module sg13cmos5l_buf_2(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:231:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  231 | module sg13cmos5l_buf_4(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:242:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  242 | module sg13cmos5l_buf_8(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:253:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  253 | module sg13cmos5l_decap_4(VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:260:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  260 | module sg13cmos5l_decap_8(VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:267:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  267 | module sg13cmos5l_dfrbp_1(Q, Q_N, CLK, D, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:284:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  284 | module sg13cmos5l_dfrbp_2(Q, Q_N, CLK, D, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:301:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  301 | module sg13cmos5l_dfrbpq_1(Q, CLK, D, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:316:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  316 | module sg13cmos5l_dfrbpq_2(Q, CLK, D, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:331:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  331 | module sg13cmos5l_dlhq_1(Q, D, GATE, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:344:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  344 | module sg13cmos5l_dlhr_1(Q, Q_N, D, GATE, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:361:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  361 | module sg13cmos5l_dlhrq_1(Q, D, GATE, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:376:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  376 | module sg13cmos5l_dllr_1(Q, Q_N, D, GATE_N, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:393:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  393 | module sg13cmos5l_dllrq_1(Q, D, GATE_N, RESET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:408:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  408 | module sg13cmos5l_dlygate4sd1_1(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:419:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  419 | module sg13cmos5l_dlygate4sd2_1(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:430:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  430 | module sg13cmos5l_dlygate4sd3_1(X, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:441:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  441 | module sg13cmos5l_ebufn_2(Z, A, TE_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:454:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  454 | module sg13cmos5l_ebufn_4(Z, A, TE_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:467:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  467 | module sg13cmos5l_ebufn_8(Z, A, TE_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:480:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  480 | module sg13cmos5l_einvn_2(Z, A, TE_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:493:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  493 | module sg13cmos5l_einvn_4(Z, A, TE_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:506:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  506 | module sg13cmos5l_einvn_8(Z, A, TE_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:519:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  519 | module sg13cmos5l_fill_1(VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:526:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  526 | module sg13cmos5l_fill_2(VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:533:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  533 | module sg13cmos5l_fill_4(VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:540:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  540 | module sg13cmos5l_fill_8(VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:547:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  547 | module sg13cmos5l_inv_1(Y, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:558:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  558 | module sg13cmos5l_inv_16(Y, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:569:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  569 | module sg13cmos5l_inv_2(Y, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:580:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  580 | module sg13cmos5l_inv_4(Y, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:591:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  591 | module sg13cmos5l_inv_8(Y, A, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:602:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  602 | module sg13cmos5l_lgcp_1(GCLK, CLK, GATE, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:615:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  615 | module sg13cmos5l_mux2_1(X, A0, A1, S, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:630:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  630 | module sg13cmos5l_mux2_2(X, A0, A1, S, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:645:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  645 | module sg13cmos5l_mux4_1(X, A0, A1, A2, A3, S0, S1, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:666:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  666 | module sg13cmos5l_nand2_1(Y, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:679:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  679 | module sg13cmos5l_nand2_2(Y, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:692:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  692 | module sg13cmos5l_nand2b_1(Y, A_N, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:705:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  705 | module sg13cmos5l_nand2b_2(Y, A_N, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:718:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  718 | module sg13cmos5l_nand3_1(Y, A, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:733:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  733 | module sg13cmos5l_nand3b_1(Y, A_N, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:748:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  748 | module sg13cmos5l_nand4_1(Y, A, B, C, D, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:765:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  765 | module sg13cmos5l_nor2_1(Y, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:778:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  778 | module sg13cmos5l_nor2_2(Y, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:791:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  791 | module sg13cmos5l_nor2b_1(Y, A, B_N, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:804:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  804 | module sg13cmos5l_nor2b_2(Y, A, B_N, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:817:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  817 | module sg13cmos5l_nor3_1(Y, A, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:832:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  832 | module sg13cmos5l_nor3_2(Y, A, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:847:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  847 | module sg13cmos5l_nor4_1(Y, A, B, C, D, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:864:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  864 | module sg13cmos5l_nor4_2(Y, A, B, C, D, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:881:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  881 | module sg13cmos5l_o21ai_1(Y, A1, A2, B1, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:896:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  896 | module sg13cmos5l_or2_1(X, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:909:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  909 | module sg13cmos5l_or2_2(X, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:922:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  922 | module sg13cmos5l_or3_1(X, A, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:937:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  937 | module sg13cmos5l_or3_2(X, A, B, C, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:952:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  952 | module sg13cmos5l_or4_1(X, A, B, C, D, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:969:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  969 | module sg13cmos5l_or4_2(X, A, B, C, D, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:986:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  986 | module sg13cmos5l_sdfbbp_1(Q, Q_N, CLK, D, RESET_B, SCD, SCE, SET_B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1009:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1009 | module sg13cmos5l_sdfrbp_1(Q, Q_N, CLK, D, RESET_B, SCD, SCE, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1030:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1030 | module sg13cmos5l_sdfrbp_2(Q, Q_N, CLK, D, RESET_B, SCD, SCE, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1051:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1051 | module sg13cmos5l_sdfrbpq_1(Q, CLK, D, RESET_B, SCD, SCE, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1070:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1070 | module sg13cmos5l_sdfrbpq_2(Q, CLK, D, RESET_B, SCD, SCE, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1089:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1089 | module sg13cmos5l_sighold(SH, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1098:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1098 | module sg13cmos5l_slgcp_1(GCLK, GATE, CLK, SCE, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1113:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1113 | module sg13cmos5l_tiehi(L_HI, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1122:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1122 | module sg13cmos5l_tielo(L_LO, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1131:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1131 | module sg13cmos5l_xnor2_1(Y, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v:1144:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1144 | module sg13cmos5l_xor2_1(X, A, B, VDD, VSS);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module sg13cmos5l_Corner(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module sg13cmos5l_Filler1000(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:25:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   25 | module sg13cmos5l_Filler10000(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:36:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | module sg13cmos5l_Filler200(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:47:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   47 | module sg13cmos5l_Filler2000(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:58:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   58 | module sg13cmos5l_Filler400(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:69:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   69 | module sg13cmos5l_Filler4000(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:80:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   80 | module sg13cmos5l_IOPadAnalog(pad, padres, vdd, vss, iovdd, iovss, padbare);
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:97:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   97 | module sg13cmos5l_IOPadIOVdd(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:108:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  108 | module sg13cmos5l_IOPadIOVss(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:119:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  119 | module sg13cmos5l_IOPadIn(pad, p2c, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:134:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  134 | module sg13cmos5l_IOPadInOut16mA(pad, c2p, p2c, c2p_en, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:153:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  153 | module sg13cmos5l_IOPadInOut30mA(pad, c2p, p2c, c2p_en, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:172:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  172 | module sg13cmos5l_IOPadInOut4mA(pad, c2p, p2c, c2p_en, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:191:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  191 | module sg13cmos5l_IOPadOut16mA(pad, c2p, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:206:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  206 | module sg13cmos5l_IOPadOut30mA(pad, c2p, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:221:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  221 | module sg13cmos5l_IOPadOut4mA(pad, c2p, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:236:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  236 | module sg13cmos5l_IOPadTriOut16mA(pad, c2p, c2p_en, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:253:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  253 | module sg13cmos5l_IOPadTriOut30mA(pad, c2p, c2p_en, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:270:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  270 | module sg13cmos5l_IOPadTriOut4mA(pad, c2p, c2p_en, vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:287:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  287 | module sg13cmos5l_IOPadVdd(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:298:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  298 | module sg13cmos5l_IOPadVss(vdd, vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:309:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  309 | module sg13cmos5l_Powercut1000(vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:316:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  316 | module sg13cmos5l_Powercut10000(vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:323:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  323 | module sg13cmos5l_Powercut2000(vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:330:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  330 | module sg13cmos5l_Powercut4000(vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:337:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  337 | module sg13cmos5l_PowercutIOVdd1000(vdd, vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:346:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  346 | module sg13cmos5l_PowercutIOVdd10000(vdd, vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:355:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  355 | module sg13cmos5l_PowercutIOVdd2000(vdd, vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:364:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  364 | module sg13cmos5l_PowercutIOVdd4000(vdd, vss, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:373:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  373 | module sg13cmos5l_PowercutVdd1000(vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:382:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  382 | module sg13cmos5l_PowercutVdd10000(vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:391:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  391 | module sg13cmos5l_PowercutVdd2000(vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: /foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v:400:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  400 | module sg13cmos5l_PowercutVdd4000(vss, iovdd, iovss);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /foss/designs/rtl2gds-flow-template/src/rtl/eight_bit_counter.sv:2:8: ... Location of module with timescale
+    2 | module eight_bit_counter (
+      |        ^~~~~~~~~~~~~~~~~
+- V e r i l a t i o n   R e p o r t: Verilator 5.054 2026-11-01 rev v5.054
+- Verilator: Built from 0.167 MB sources in 121 modules, into 0.019 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.010 s (elab=0.005, cvt=0.001, bld=0.000); cpu 0.006 s on 1 threads; allocated 25.543 MB

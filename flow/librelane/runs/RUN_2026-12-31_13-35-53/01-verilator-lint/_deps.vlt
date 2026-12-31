@@ -1,0 +1,7 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/b7e89807d46a4bd585ef0fe6d1c70dad.bb.v"
+lint_off -rule UNDRIVEN -file "/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/foss/designs/rtl2gds-flow-template/flow/librelane/runs/RUN_2026-12-31_13-35-53/tmp/d2ee6b8f4c084ac1a728bc3ad7b64999.bb.v"
